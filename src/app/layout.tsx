@@ -1,29 +1,33 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
+import portfolioData from "../data/portfolio.json";
+import { PortfolioData } from "../types/portfolio";
 
-const geistSans = Geist({
+const data: PortfolioData = portfolioData as PortfolioData;
+
+const inter = Inter({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const manrope = Manrope({
+  variable: "--font-heading",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://muhammadsamidev.vercel.app"),
   title: {
-    default: "Muhammad Sami | Senior Software Engineer & Full-Stack Developer",
+    default: "Muhammad Sami | Full-Stack Developer & API Specialist",
     template: "%s | Muhammad Sami"
   },
-  description: "Senior Software Engineer with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js. Expert in PHP, JavaScript, TypeScript, MySQL, and API integrations. Available for freelance projects on Fiverr and Upwork.",
+  description: "Full-Stack Developer & API Specialist with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js. Expert in PHP, JavaScript, TypeScript, MySQL, and API integrations. Available for freelance projects on Fiverr and Upwork.",
   keywords: [
     "Muhammad Sami",
-    "Software Engineer",
     "Full-Stack Developer",
-    "Laravel Developer", 
+    "API Specialist",
+    "Laravel Developer",
     "PHP Developer",
     "React Developer",
     "Next.js Developer",
@@ -62,22 +66,22 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://muhammadsamidev.vercel.app",
-    title: "Muhammad Sami | Senior Software Engineer & Full-Stack Developer",
-    description: "Senior Software Engineer with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js. Expert in PHP, JavaScript, TypeScript, and API integrations.",
+    title: "Muhammad Sami | Full-Stack Developer & API Specialist",
+    description: "Full-Stack Developer & API Specialist with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js.",
     siteName: "Muhammad Sami Portfolio",
     images: [
       {
         url: "/avatar-main.png",
         width: 1200,
         height: 630,
-        alt: "Muhammad Sami - Senior Software Engineer",
+        alt: "Muhammad Sami - Full-Stack Developer & API Specialist",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muhammad Sami | Senior Software Engineer & Full-Stack Developer",
-    description: "Senior Software Engineer with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js.",
+    title: "Muhammad Sami | Full-Stack Developer & API Specialist",
+    description: "Full-Stack Developer & API Specialist with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js.",
     images: ["/avatar-main.png"],
     creator: "@muhammad_sami_dev",
   },
@@ -100,9 +104,9 @@ export default function RootLayout({
       <head>
         <link rel="icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" href="/avatar-main.png" />
-        <meta name="theme-color" content="#1e293b" />
+        <meta name="theme-color" content="#141414" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        
+
         {/* Structured Data */}
         <script
           type="application/ld+json"
@@ -110,29 +114,29 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              "name": "Muhammad Sami",
-              "jobTitle": "Senior Software Engineer",
-              "description": "Senior Software Engineer with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js.",
+              "name": data.personalInfo.profileName,
+              "jobTitle": data.personalInfo.title,
+              "description": "Full-Stack Developer & API Specialist with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js.",
               "url": "https://muhammadsamidev.vercel.app",
-              "image": "https://muhammadsamidev.vercel.app/avatar-main.png",
-              "email": "mohammadsami501@gmail.com",
-              "telephone": "+92 3132835015",
+              "image": `https://muhammadsamidev.vercel.app${data.personalInfo.avatar}`,
+              "email": data.personalInfo.email,
+              "telephone": data.personalInfo.phone,
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Karachi",
                 "addressCountry": "Pakistan"
               },
               "sameAs": [
-                "https://github.com/sami-1999",
-                "https://linkedin.com/in/muhammad-sami-dev",
-                "https://www.fiverr.com/muhammad_sami_dev",
-                "https://www.upwork.com/freelancers/muhammadsami"
+                data.personalInfo.github,
+                data.personalInfo.linkedin,
+                data.personalInfo.fiverr,
+                data.personalInfo.upwork
               ],
               "knowsAbout": [
                 "PHP",
                 "Laravel",
                 "JavaScript",
-                "TypeScript", 
+                "TypeScript",
                 "React.js",
                 "Next.js",
                 "MySQL",
@@ -145,7 +149,7 @@ export default function RootLayout({
               ],
               "hasOccupation": {
                 "@type": "Occupation",
-                "name": "Software Engineer",
+                "name": data.personalInfo.title,
                 "occupationLocation": {
                   "@type": "City",
                   "name": "Karachi, Pakistan"
@@ -154,7 +158,7 @@ export default function RootLayout({
             })
           }}
         />
-        
+
         {/* Additional SEO Tags */}
         <meta property="og:site_name" content="Muhammad Sami Portfolio" />
         <meta name="author" content="Muhammad Sami" />
@@ -163,13 +167,13 @@ export default function RootLayout({
         <meta name="revisit-after" content="7 days" />
         <meta name="distribution" content="web" />
         <meta name="rating" content="general" />
-        
+
         {/* Preconnect for performance */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${inter.variable} ${manrope.variable} antialiased`}
       >
         {children}
       </body>

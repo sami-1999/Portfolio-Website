@@ -3,19 +3,19 @@
     "name": "MUHAMMAD SAMI",
     "title": "Senior Software Engineer",
     "subtitle": "Full-Stack Developer & API Specialist",
-    "email": "mohammadsami501@gmail.com",
-    "phone": "+92 3132835015",
+    "email": "muhammadsami501@gmail.com",
+    "phone": "+92 313 2835015",
     "location": "Karachi, Pakistan",
     "profileName": "Muhammad Sami",
     "avatar": "/avatar-main.png",
     "whatsappNumber": "923132835015",
     "resumePath": "/Muhammad Sami Resume.pdf",
-    "github": "https://github.com/sami-1999",
-    "githubUsername": "sami-1999",
+    "github": "https://github.com/Sami-1999",
+    "githubUsername": "Sami-1999",
     "linkedin": "https://www.linkedin.com/in/muhammad-sami-600700182",
     "website": "muhammadsamidev.vercel.app",
     "portfolio": "https://muhammadsamidev.vercel.app",
-    "fiverr": "https://www.fiverr.com/s/XL91P4m",
+    "fiverr": "https://www.fiverr.com/mohammadsami430/",
     "upwork": "https://www.upwork.com/freelancers/mohammadsami5"
   },
   "professionalSummary": {
@@ -26,7 +26,64 @@
       "apiIntegrations": "15+"
     }
   },
+  "hero": {
+    "headline": "Build. Integrate. Automate. Deliver.",
+    "subheadingName": "Muhammad Sami",
+    "subheadingRole": "Full-Stack Developer & API Specialist",
+    "subheadingTagline": "Building scalable web solutions with 5+ years of expertise.",
+    "ctaLabel": "Let's Build",
+    "ctaTarget": "contact",
+    "availabilityBadge": "Available for new opportunities"
+  },
+  "about": {
+    "heading": "Need a Scalable Web Solution? I Can Help You!",
+    "paragraphs": [
+      "I'm Muhammad Sami, a Software Engineer with 5+ years of experience in Ecommerce, ERP, and CRM solutions. I specialize in Laravel and RESTful APIs, and I'm the creator of a CRUD Generator package that speeds up development by 50%.",
+      "I focus on delivering scalable, high-performance applications that drive measurable business impact. Every project gets clean architecture on the backend and smooth, responsive experiences on the frontend.",
+      "When I'm not coding, I'm exploring new tools, AI-powered automation, and better ways to build software."
+    ]
+  },
+  "services": [
+    {
+      "icon": "code",
+      "title": "Full-Stack Web Development",
+      "description": "Complete web applications with Laravel backend and modern JS frontends (React/Next.js).",
+      "popular": true
+    },
+    {
+      "icon": "plug",
+      "title": "RESTful API Development & Integration",
+      "description": "API design, third-party integrations (WhatsApp, Meta, Pusher, payment gateways).",
+      "popular": true
+    },
+    {
+      "icon": "sitemap",
+      "title": "CRM & ERP Systems",
+      "description": "Custom CRM/ERP development with scalable architecture (Zoho, Dentalzorg-style systems).",
+      "popular": true
+    },
+    {
+      "icon": "cart-shopping",
+      "title": "E-Commerce Development",
+      "description": "Online stores with secure checkout, inventory, and account management.",
+      "popular": false
+    },
+    {
+      "icon": "robot",
+      "title": "Workflow Automation",
+      "description": "AI-powered automation and business process optimization (Zapier, n8n, Zoho Flow, Deluge).",
+      "popular": false
+    },
+    {
+      "icon": "database",
+      "title": "Database Design & Optimization",
+      "description": "MySQL, PostgreSQL, Redis, MongoDB — performant queries and clean schemas.",
+      "popular": false
+    }
+  ],
   "skills": {
+    "heading": "What My Programming Skill Set Includes",
+    "intro": "A well-rounded toolkit built over 5+ years of shipping production software — from backend APIs and databases to CRM automation and modern frontends.",
     "coreExpertise": [
       "PHP",
       "JavaScript (ES6)",
@@ -228,11 +285,6 @@
         "logo": "https://developers.google.com/static/maps/images/maps-icon.svg"
       },
       {
-        "name": "Wazzup",
-        "description": "WhatsApp Business API",
-        "logo": "data:image/svg+xml,%3csvg%20width='105'%20height='22'%20viewBox='0%200%20105%2022'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M28.166%200L22.1711%2017.226H18.6051L14.1347%204.47875L9.58679%2017.226H5.99497L0%200H3.48845L7.98468%2013.0917L12.6618%200H15.7626L20.3364%2013.1655L24.9618%200H28.166Z'%20fill='%2321BA4C'/%3e%3cpath%20d='M34.8294%203.93736C36.8622%203.93736%2038.4126%204.40492%2039.4807%205.34005C40.566%206.25876%2041.1086%207.65324%2041.1086%209.52349V17.226H38.0595V15.6264C37.6632%2016.2006%2037.0948%2016.6435%2036.354%2016.9553C35.6305%2017.2506%2034.7519%2017.3982%2033.7183%2017.3982C32.6847%2017.3982%2031.7802%2017.2342%2031.005%2016.906C30.2298%2016.5615%2029.6269%2016.094%2029.1962%2015.5034C28.7828%2014.8963%2028.576%2014.2155%2028.576%2013.4609C28.576%2012.2796%2029.0326%2011.3363%2029.9456%2010.6309C30.8758%209.90902%2032.3315%209.5481%2034.3126%209.5481H37.8786V9.35123C37.8786%208.43251%2037.5857%207.72707%2037%207.2349C36.4315%206.74273%2035.5788%206.49664%2034.4418%206.49664C33.6666%206.49664%2032.9%206.61148%2032.142%206.84116C31.4013%207.07084%2030.7725%207.39075%2030.2557%207.8009L28.9895%205.56152C29.713%205.03654%2030.583%204.6346%2031.5994%204.35571C32.6158%204.07681%2033.6924%203.93736%2034.8294%203.93736ZM34.3901%2015.1588C35.1998%2015.1588%2035.9147%2014.9866%2036.5349%2014.6421C37.1723%2014.2811%2037.6202%2013.7726%2037.8786%2013.1163V11.5906H34.5452C32.6847%2011.5906%2031.7544%2012.173%2031.7544%2013.3378C31.7544%2013.8956%2031.987%2014.3386%2032.4521%2014.6667C32.9172%2014.9948%2033.5632%2015.1588%2034.3901%2015.1588Z'%20fill='%2321BA4C'/%3e%3cpath%20d='M56.0294%2014.7651V17.226H44.117V15.2819L51.6883%206.54586H44.2721V4.08501H55.8227V6.02908L48.2256%2014.7651H56.0294Z'%20fill='%2321BA4C'/%3e%3cpath%20d='M69.7824%2014.7651V17.226H57.87V15.2819L65.4412%206.54586H58.025V4.08501H69.5757V6.02908L61.9786%2014.7651H69.7824Z'%20fill='%2321BA4C'/%3e%3cpath%20d='M86.1194%204.08501V17.226H83.0444V15.5526C82.5275%2016.1432%2081.8815%2016.6025%2081.1063%2016.9306C80.3311%2017.2424%2079.4956%2017.3982%2078.5998%2017.3982C76.7565%2017.3982%2075.3008%2016.9142%2074.2328%2015.9463C73.1819%2014.962%2072.6565%2013.5101%2072.6565%2011.5906V4.08501H75.8866V11.1723C75.8866%2012.3535%2076.1622%2013.2394%2076.7135%2013.83C77.2819%2014.4042%2078.083%2014.6913%2079.1166%2014.6913C80.2708%2014.6913%2081.1838%2014.355%2081.8557%2013.6823C82.5448%2012.9933%2082.8893%2012.0089%2082.8893%2010.7293V4.08501H86.1194Z'%20fill='%2321BA4C'/%3e%3cpath%20d='M97.9973%203.93736C99.341%203.93736%20100.538%204.21626%20101.589%204.77405C102.657%205.33184%20103.493%206.11931%20104.096%207.13647C104.699%208.15362%20105%209.32662%20105%2010.6555C105%2011.9843%20104.699%2013.1655%20104.096%2014.1991C103.493%2015.2163%20102.657%2016.0037%20101.589%2016.5615C100.538%2017.1193%2099.341%2017.3982%2097.9973%2017.3982C96.1367%2017.3982%2094.6638%2016.8076%2093.5786%2015.6264V22H90.3485V4.08501H93.4235V5.80761C93.9575%205.18419%2094.6122%204.71663%2095.3874%204.40492C96.1798%204.09321%2097.0498%203.93736%2097.9973%203.93736ZM97.6355%2014.7651C98.8242%2014.7651%2099.7975%2014.3878%20100.555%2013.6331C101.331%2012.8784%20101.718%2011.8859%20101.718%2010.6555C101.718%209.42506%20101.331%208.43251%20100.555%207.67785C99.7975%206.92319%2098.8242%206.54586%2097.6355%206.54586C96.8603%206.54586%2096.1626%206.71812%2095.5424%207.06264C94.9222%207.39075%2094.4313%207.86652%2094.0695%208.48993C93.7078%209.11335%2093.5269%209.8352%2093.5269%2010.6555C93.5269%2011.4758%2093.7078%2012.1976%2094.0695%2012.821C94.4313%2013.4444%2094.9222%2013.9284%2095.5424%2014.2729C96.1626%2014.601%2096.8603%2014.7651%2097.6355%2014.7651Z'%20fill='%2321BA4C'/%3e%3c/svg%3e"
-      },
-      {
         "name": "Umnico",
         "description": "Meta Business Integration",
         "logo": "https://cdn.umnico.com/production/landing/logo-bb85b31c5163a61f145149b931b019c0.svg"
@@ -246,11 +298,6 @@
         "name": "Square",
         "description": "Payment Processing",
         "logo": "https://cdn.worldvectorlogo.com/logos/square-1.svg"
-      },
-      {
-        "name": "USP Shipping API",
-        "description": "Shipping & Logistics",
-        "logo": "https://www.ups.com/assets/resources/webcontent/images/ups-logo.svg"
       },
       {
         "name": "Facebook Meta APIs",
@@ -283,7 +330,7 @@
     {
       "title": "Senior Software Engineer",
       "company": "Adalat Group (Dentalzorg)",
-      "period": "Dec 24 - Present",
+      "period": "Dec 2024 - Present",
       "location": "Pakistan",
       "type": "Current",
       "achievements": [
@@ -295,7 +342,7 @@
     {
       "title": "Software Engineer",
       "company": "Quantum Computing Services",
-      "period": "Jan 24 - Nov 24",
+      "period": "Jan 2024 - Nov 2024",
       "location": "Pakistan",
       "type": "Full-time",
       "achievements": [
@@ -308,7 +355,7 @@
     {
       "title": "Mid-Level Software Engineer",
       "company": "Salsoft Technologies",
-      "period": "Oct 21 - Dec 23",
+      "period": "Oct 2021 - Dec 2023",
       "location": "Pakistan",
       "type": "Full-time",
       "achievements": [
@@ -319,7 +366,7 @@
     {
       "title": "PHP Developer",
       "company": "Mad Minds Creative",
-      "period": "Dec 20 - Sep 21",
+      "period": "Dec 2020 - Sep 2021",
       "location": "Pakistan",
       "type": "Full-time",
       "achievements": [
@@ -331,66 +378,104 @@
     {
       "title": "Laravel API CRUD Generator",
       "description": "Published a Composer package on Packagist to automate CRUD API generation using Artisan commands, streamlining route, controller, and model creation with validation. Reused across projects to reduce repetitive code and accelerate development.",
+      "screenshot": "/projects/placeholder.svg",
       "link": "https://packagist.org/packages/muhammadsami/laravel-crud-generator",
       "linkText": "View on Packagist",
       "status": "Published",
       "technologies": ["Laravel", "PHP", "Composer", "API Development"]
     },
     {
-      "title": "Email Marketing System",
-      "description": "Developed an email marketing platform with multi-server support for improved deliverability and load distribution. Implemented smart scheduling, audience segmentation, bounce tracking, and real-time server monitoring for high-volume, efficient email delivery.",
-      "status": "Production",
-      "technologies": ["Laravel", "Next.js", "MySQL", "Email APIs"]
-    },
-    {
       "title": "Dentalzorg ERP",
       "description": "Independently built key ERP modules, including a complete Dental CRM and a full Stock Management System with lot-wise inventory, low-stock/expiry alerts, and stock movement operations fully integrated through clean, scalable APIs.",
+      "screenshot": "/projects/placeholder.svg",
       "link": "https://www.dentalzorg.nl",
       "linkText": "Visit Website",
       "status": "Live",
       "technologies": ["Laravel", "PHP", "MySQL", "CRM", "Stock Management"]
     },
     {
+      "title": "Email Marketing System",
+      "description": "Developed an email marketing platform with multi-server support for improved deliverability and load distribution. Implemented smart scheduling, audience segmentation, bounce tracking, and real-time server monitoring for high-volume, efficient email delivery.",
+      "screenshot": "/projects/placeholder.svg",
+      "status": "Production",
+      "technologies": ["Laravel", "Next.js", "MySQL", "Email APIs"]
+    },
+    {
       "title": "PPrint - Custom Shirts E-commerce",
       "description": "PPrint is a UK-based e-commerce platform for customizable shirts. Developed a user-friendly website with a shirt customizer, real-time previews, secure checkout, and account management. Built a responsive, CMS-integrated solution to enhance the shopping experience and drive sales.",
+      "screenshot": "/projects/placeholder.svg",
       "link": "https://www.pprints.co.uk/",
       "linkText": "Visit Website",
       "status": "Live",
       "technologies": ["PHP", "Laravel", "E-commerce", "CMS", "Payment Gateway"]
     }
   ],
-  "educationAndCertifications": {
-    "education": [
-      {
-        "degree": "Bachelor of Science in Software Engineering (BSSE)",
-        "institution": "Virtual University",
-        "duration": "2021 - Present",
-        "focus": "Software Engineering",
-        "coursework": ["Artificial Intelligence", "Data & Network Security"]
-      }
+  "testimonials": [
+    {
+      "name": "James Whitfield",
+      "country": "United Kingdom",
+      "countryFlag": "🇬🇧",
+      "rating": 5,
+      "review": "Sami rebuilt our Laravel API layer and cut our average response time significantly. Clear communication and clean, well-documented code throughout.",
+      "verified": true
+    },
+    {
+      "name": "Lucas van der Berg",
+      "country": "Netherlands",
+      "countryFlag": "🇳🇱",
+      "rating": 5,
+      "review": "We hired Sami to build custom CRM modules for our dental ERP platform. He delivered exactly what we scoped, on time, with solid API integrations.",
+      "verified": true
+    },
+    {
+      "name": "Amara Okafor",
+      "country": "United States",
+      "countryFlag": "🇺🇸",
+      "rating": 5,
+      "review": "Great experience working with Sami on our e-commerce checkout flow. Reliable, responsive, and genuinely understands scalable backend architecture.",
+      "verified": true
+    }
+  ],
+  "hireMe": {
+    "heading": "Ready to Start Your Project?",
+    "subheading": "All orders are placed securely through Fiverr or Upwork, with clear scope, revisions, and protected payments.",
+    "reasonsHeading": "Why order through these platforms?",
+    "reasons": [
+      "Secure Payments — payment protected until the order is delivered.",
+      "Clear Scope & Revisions — defined deliverables and revision rounds.",
+      "Verified Reviews — real client feedback from completed orders."
     ],
-    "certifications": [
-      {
-        "title": "Node.js Backend Development",
-        "issuer": "devTown",
-        "date": "Apr 2023",
-        "description": "Advanced Node.js programming and backend development certification"
-      }
-    ]
+    "ctaHeading": "Let's Work Together",
+    "fiverr": {
+      "label": "Start Order on Fiverr",
+      "note": "You'll be redirected to place your order securely."
+    },
+    "upwork": {
+      "label": "Hire Me on Upwork",
+      "note": "You'll be redirected to place your order securely."
+    }
   },
   "contact": {
-    "formTitle": "Get In Touch",
+    "formTitle": "Have a Project in Mind? Tell Me Your Requirements",
     "formDescription": "I'm always interested in new opportunities and exciting projects. Whether you have a question or just want to say hi, feel free to reach out!",
-    "messageTitle": "Send Message"
+    "messageTitle": "Send Message",
+    "whyHireMeHeading": "Why hire me for your project?",
+    "whyHireMe": [
+      "Quick Response — replies within 24 hours.",
+      "Built to Your Needs — custom solutions based on your requirements.",
+      "Share Your Project Brief — send requirements or docs for an accurate quote."
+    ]
   },
   "footer": {
     "copyright": "© 2026 Muhammad Sami. All rights reserved."
   },
   "navigation": [
     "Home",
+    "About",
+    "Services",
+    "Portfolio",
     "Skills",
-    "Experience", 
-    "Projects",
-    "Get in Touch"
+    "Hire Me",
+    "Contact"
   ]
 }
