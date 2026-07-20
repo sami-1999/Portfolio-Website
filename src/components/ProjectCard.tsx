@@ -26,15 +26,15 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
       transition={{ duration: 0.5, delay: index * 0.06 }}
       viewport={{ once: true }}
     >
-      <Card className="p-0 overflow-hidden h-full flex flex-col">
+      <Card className="group p-0 overflow-hidden h-full flex flex-col">
         {project.screenshot && (
-          <div className="relative w-full h-48 bg-background-alt">
+          <div className="relative w-full h-56 bg-background-alt overflow-hidden">
             <Image
               src={project.screenshot}
               alt={`${project.title} screenshot`}
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover"
+              className="object-cover object-top transition-[object-position] duration-[4000ms] ease-linear group-hover:object-bottom"
               loading="lazy"
             />
           </div>
