@@ -376,19 +376,9 @@
   ],
   "projects": [
     {
-      "title": "Laravel API CRUD Generator",
-      "description": "Published a Composer package on Packagist to automate CRUD API generation using Artisan commands, streamlining route, controller, and model creation with validation. Reused across projects to reduce repetitive code and accelerate development.",
-      "screenshot": "/projects/placeholder.svg",
-      "link": "https://packagist.org/packages/muhammadsami/laravel-crud-generator",
-      "linkText": "View on Packagist",
-      "status": "Published",
-      "technologies": ["Laravel", "PHP", "Composer", "API Development"],
-      "featured": true
-    },
-    {
       "title": "Dentalzorg ERP",
       "description": "Independently built key ERP modules for Dentalzorg, including a complete Dental CRM, a full Stock/Inventory Management system (lot-wise tracking, low-stock and expiry alerts, stock movement operations), an Asset Management module, and a Feedback Management system — plus select modules within the broader Order Management (OMS) and Project Management (PMS) systems, all integrated through clean, scalable APIs.",
-      "screenshot": "/projects/placeholder.svg",
+      "screenshot": "/projects/dentalzorg.png",
       "link": "https://www.dentalzorg.nl",
       "linkText": "Visit Website",
       "status": "Live",
@@ -398,12 +388,58 @@
     {
       "title": "PPrint - Custom Shirts E-commerce",
       "description": "PPrint is a UK-based e-commerce platform for customizable shirts. Built a shirt customizer that lets shoppers pick styles and colors and add personalized text or graphics, with real-time previews, secure checkout, and account management — a responsive, CMS-integrated solution designed to enhance the shopping experience and drive sales.",
-      "screenshot": "/projects/placeholder.svg",
+      "screenshot": "/projects/pprint.png",
       "link": "https://www.pprints.co.uk/",
       "linkText": "Visit Website",
       "status": "Live",
       "technologies": ["PHP", "Laravel", "E-commerce", "CMS", "Payment Gateway"],
       "featured": true
+    },
+    {
+      "title": "International Math Bee",
+      "description": "Web application for International Math Bee, a competitive math event platform supporting student registrations, event/round management, and participant tracking for a global audience.",
+      "screenshot": "/projects/international-math-bee.png",
+      "link": "https://internationalmathbee.org/app/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "MySQL", "Event Management"],
+      "featured": true
+    },
+    {
+      "title": "Laravel API CRUD Generator",
+      "description": "Published a Composer package on Packagist to automate CRUD API generation using Artisan commands, streamlining route, controller, and model creation with validation. Reused across projects to reduce repetitive code and accelerate development.",
+      "screenshot": "/projects/placeholder.svg",
+      "link": "https://packagist.org/packages/muhammadsami/laravel-crud-generator",
+      "linkText": "View on Packagist",
+      "status": "Published",
+      "technologies": ["Laravel", "PHP", "Composer", "API Development"]
+    },
+    {
+      "title": "Peoplefundme - Crowdfunding Platform",
+      "description": "Peoplefundme.com helps individuals, families, groups, and organizations raise funds for causes they care about. Built campaign pages, donation tracking, and social sharing tools to keep fundraising transparent and simple for everyone involved.",
+      "screenshot": "/projects/peoplefundme.png",
+      "link": "https://peoplefundme.com",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "Payment Gateway", "Crowdfunding"]
+    },
+    {
+      "title": "FireQuick",
+      "description": "Marketing and service-request website for FireQuick, built with a focus on fast performance and clear calls-to-action to turn visitors into leads.",
+      "screenshot": "/projects/firequick.png",
+      "link": "https://firequick.com/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "Web Development"]
+    },
+    {
+      "title": "Dubai Desert Safari",
+      "description": "Booking website for Dubai Desert Safari, a tourism platform showcasing desert safari tour packages with itinerary details, pricing, and an online booking/inquiry flow built for international travelers.",
+      "screenshot": "/projects/dubai-desert-safari.png",
+      "link": "https://www.dubaidesertsafari.ae/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "Travel & Booking", "CMS"]
     },
     {
       "title": "Email Marketing System",
@@ -427,15 +463,6 @@
       "technologies": ["PHP", "Laravel", "Real-time", "Social Network"]
     },
     {
-      "title": "Peoplefundme - Crowdfunding Platform",
-      "description": "Peoplefundme.com helps individuals, families, groups, and organizations raise funds for causes they care about. Built campaign pages, donation tracking, and social sharing tools to keep fundraising transparent and simple for everyone involved.",
-      "screenshot": "/projects/placeholder.svg",
-      "link": "https://peoplefundme.com",
-      "linkText": "Visit Website",
-      "status": "Live",
-      "technologies": ["PHP", "Laravel", "Payment Gateway", "Crowdfunding"]
-    },
-    {
       "title": "Website Design Engine",
       "description": "A responsive web design and development agency site built around a simple philosophy: don't just build websites, build brands. Showcases creative, brand-focused design services with a clean, conversion-oriented layout.",
       "screenshot": "/projects/placeholder.svg",
@@ -450,33 +477,6 @@
       "linkText": "Visit Website",
       "status": "Live",
       "technologies": ["PHP", "Laravel", "Payment Gateway", "MySQL"]
-    },
-    {
-      "title": "International Math Bee",
-      "description": "Web application for International Math Bee, a competitive math event platform supporting student registrations, event/round management, and participant tracking for a global audience.",
-      "screenshot": "/projects/placeholder.svg",
-      "link": "https://internationalmathbee.org/app/",
-      "linkText": "Visit Website",
-      "status": "Live",
-      "technologies": ["PHP", "Laravel", "MySQL", "Event Management"]
-    },
-    {
-      "title": "FireQuick",
-      "description": "Marketing and service-request website for FireQuick, built with a focus on fast performance and clear calls-to-action to turn visitors into leads.",
-      "screenshot": "/projects/placeholder.svg",
-      "link": "https://firequick.com/",
-      "linkText": "Visit Website",
-      "status": "Live",
-      "technologies": ["PHP", "Laravel", "Web Development"]
-    },
-    {
-      "title": "Dubai Desert Safari",
-      "description": "Booking website for Dubai Desert Safari, a tourism platform showcasing desert safari tour packages with itinerary details, pricing, and an online booking/inquiry flow built for international travelers.",
-      "screenshot": "/projects/placeholder.svg",
-      "link": "https://www.dubaidesertsafari.ae/",
-      "linkText": "Visit Website",
-      "status": "Live",
-      "technologies": ["PHP", "Laravel", "Travel & Booking", "CMS"]
     }
   ],
   "testimonials": [
