@@ -382,16 +382,28 @@
       "link": "https://packagist.org/packages/muhammadsami/laravel-crud-generator",
       "linkText": "View on Packagist",
       "status": "Published",
-      "technologies": ["Laravel", "PHP", "Composer", "API Development"]
+      "technologies": ["Laravel", "PHP", "Composer", "API Development"],
+      "featured": true
     },
     {
       "title": "Dentalzorg ERP",
-      "description": "Independently built key ERP modules, including a complete Dental CRM and a full Stock Management System with lot-wise inventory, low-stock/expiry alerts, and stock movement operations fully integrated through clean, scalable APIs.",
+      "description": "Independently built key ERP modules for Dentalzorg, including a complete Dental CRM, a full Stock/Inventory Management system (lot-wise tracking, low-stock and expiry alerts, stock movement operations), an Asset Management module, and a Feedback Management system — plus select modules within the broader Order Management (OMS) and Project Management (PMS) systems, all integrated through clean, scalable APIs.",
       "screenshot": "/projects/placeholder.svg",
       "link": "https://www.dentalzorg.nl",
       "linkText": "Visit Website",
       "status": "Live",
-      "technologies": ["Laravel", "PHP", "MySQL", "CRM", "Stock Management"]
+      "technologies": ["Laravel", "PHP", "MySQL", "CRM", "ERP"],
+      "featured": true
+    },
+    {
+      "title": "PPrint - Custom Shirts E-commerce",
+      "description": "PPrint is a UK-based e-commerce platform for customizable shirts. Built a shirt customizer that lets shoppers pick styles and colors and add personalized text or graphics, with real-time previews, secure checkout, and account management — a responsive, CMS-integrated solution designed to enhance the shopping experience and drive sales.",
+      "screenshot": "/projects/placeholder.svg",
+      "link": "https://www.pprints.co.uk/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "E-commerce", "CMS", "Payment Gateway"],
+      "featured": true
     },
     {
       "title": "Email Marketing System",
@@ -401,13 +413,70 @@
       "technologies": ["Laravel", "Next.js", "MySQL", "Email APIs"]
     },
     {
-      "title": "PPrint - Custom Shirts E-commerce",
-      "description": "PPrint is a UK-based e-commerce platform for customizable shirts. Developed a user-friendly website with a shirt customizer, real-time previews, secure checkout, and account management. Built a responsive, CMS-integrated solution to enhance the shopping experience and drive sales.",
+      "title": "Husmescobeats - Music Production Marketplace",
+      "description": "A marketplace platform for producer Huseni Bembe, giving music producers and artists a shared space to license and sell beats. Built to provide affordable access to quality instrumentals while giving emerging producers a real platform to grow their careers.",
       "screenshot": "/projects/placeholder.svg",
-      "link": "https://www.pprints.co.uk/",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "E-commerce", "Payment Gateway"]
+    },
+    {
+      "title": "The Social Stash",
+      "description": "A full-featured social networking platform with core social media functionality — profiles, posts, friend/follow connections, and real-time interactions — built with the same essential feature set users expect from mainstream platforms like Facebook.",
+      "screenshot": "/projects/placeholder.svg",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "Real-time", "Social Network"]
+    },
+    {
+      "title": "Peoplefundme - Crowdfunding Platform",
+      "description": "Peoplefundme.com helps individuals, families, groups, and organizations raise funds for causes they care about. Built campaign pages, donation tracking, and social sharing tools to keep fundraising transparent and simple for everyone involved.",
+      "screenshot": "/projects/placeholder.svg",
+      "link": "https://peoplefundme.com",
       "linkText": "Visit Website",
       "status": "Live",
-      "technologies": ["PHP", "Laravel", "E-commerce", "CMS", "Payment Gateway"]
+      "technologies": ["PHP", "Laravel", "Payment Gateway", "Crowdfunding"]
+    },
+    {
+      "title": "Website Design Engine",
+      "description": "A responsive web design and development agency site built around a simple philosophy: don't just build websites, build brands. Showcases creative, brand-focused design services with a clean, conversion-oriented layout.",
+      "screenshot": "/projects/placeholder.svg",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "Web Design", "Responsive"]
+    },
+    {
+      "title": "Gotta Be In It To Win It - Lottery Platform",
+      "description": "A lottery and sweepstakes platform with entry management, draws, and prize administration, built to deliver a smooth, trustworthy entry experience from ticket purchase through to winner selection.",
+      "screenshot": "/projects/placeholder.svg",
+      "link": "https://gottabeinittowinit.com/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "Payment Gateway", "MySQL"]
+    },
+    {
+      "title": "International Math Bee",
+      "description": "Web application for International Math Bee, a competitive math event platform supporting student registrations, event/round management, and participant tracking for a global audience.",
+      "screenshot": "/projects/placeholder.svg",
+      "link": "https://internationalmathbee.org/app/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "MySQL", "Event Management"]
+    },
+    {
+      "title": "FireQuick",
+      "description": "Marketing and service-request website for FireQuick, built with a focus on fast performance and clear calls-to-action to turn visitors into leads.",
+      "screenshot": "/projects/placeholder.svg",
+      "link": "https://firequick.com/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "Web Development"]
+    },
+    {
+      "title": "Dubai Desert Safari",
+      "description": "Booking website for Dubai Desert Safari, a tourism platform showcasing desert safari tour packages with itinerary details, pricing, and an online booking/inquiry flow built for international travelers.",
+      "screenshot": "/projects/placeholder.svg",
+      "link": "https://www.dubaidesertsafari.ae/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "Travel & Booking", "CMS"]
     }
   ],
   "testimonials": [

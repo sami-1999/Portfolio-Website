@@ -87,6 +87,7 @@ export interface Project {
   linkText?: string;
   status: string;
   technologies?: string[];
+  featured?: boolean;
 }
 
 export interface Testimonial {
