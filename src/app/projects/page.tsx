@@ -12,7 +12,7 @@ const data: PortfolioData = portfolioData as PortfolioData;
 
 export const metadata: Metadata = {
   title: "All Projects",
-  description: "Full list of projects built by Muhammad Sami — Laravel APIs, CRM/ERP systems, e-commerce platforms, and more.",
+  description: "Full list of projects built by Muhammad Sami — AI integrations (MCP, voice agents), Laravel APIs, CRM/ERP systems, e-commerce platforms, and more.",
 };
 
 export default function ProjectsPage() {
@@ -35,7 +35,7 @@ export default function ProjectsPage() {
         <div className="mb-12 max-w-2xl">
           <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">All Projects</h1>
           <p className="text-slate-400 text-lg leading-relaxed">
-            Every project I&apos;ve shipped — from published open-source packages to full CRM/ERP systems,
+            Every project I&apos;ve shipped — from AI integrations and open-source packages to full CRM/ERP systems,
             e-commerce platforms, and client websites.
           </p>
         </div>

@@ -2,8 +2,10 @@
 
 import { motion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faArrowRight, faCalendarCheck, faLayerGroup, faPlug } from "@fortawesome/free-solid-svg-icons";
+import { faArrowRight, faCalendarCheck, faDownload, faLayerGroup, faPlug } from "@fortawesome/free-solid-svg-icons";
 import { Hero as HeroData, ProfessionalSummary } from "../types/portfolio";
+import { links } from "../lib/links";
+import { scrollToSection } from "../lib/scroll";
 
 interface HeroProps {
   hero: HeroData;
@@ -20,19 +22,12 @@ function splitHeadlineForAccent(headline: string) {
 }
 
 const statItems = (stats: ProfessionalSummary["stats"]) => [
-  { icon: faCalendarCheck, value: `${stats.yearsExperience}+`, label: "Years of Experience" },
+  { icon: faCalendarCheck, value: `${stats.yearsExperience}+`, label: "Years Experience" },
   { icon: faLayerGroup, value: stats.projectsCompleted, label: "Projects Delivered" },
   { icon: faPlug, value: stats.apiIntegrations, label: "API Integrations" },
 ];
 
 export default function Hero({ hero, stats }: HeroProps) {
-  const scrollToContact = () => {
-    const element = document.getElementById(hero.ctaTarget);
-    if (element) {
-      window.scrollTo({ top: element.offsetTop - 80, behavior: "smooth" });
-    }
-  };
-
   return (
     <section id="home" className="relative pt-40 pb-20 overflow-hidden grid-pattern">
       <div className="bg-orb w-[420px] h-[420px] bg-accent/10 -top-32 -left-32"></div>
@@ -61,9 +56,13 @@ export default function Hero({ hero, stats }: HeroProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="flex justify-center mb-16"
+          className="flex flex-col sm:flex-row justify-center gap-4 mb-16"
         >
-          <button onClick={scrollToContact} className="btn-primary px-8 py-4 text-base">
+          <a href={links.resume} download={links.resumeFileName} className="btn-primary px-8 py-4 text-base">
+            <FontAwesomeIcon icon={faDownload} className="mr-2" />
+            {hero.resumeCtaLabel}
+          </a>
+          <button onClick={() => scrollToSection(hero.ctaTarget)} className="btn-secondary px-8 py-4 text-base">
             {hero.ctaLabel}
             <FontAwesomeIcon icon={faArrowRight} className="ml-2" />
           </button>

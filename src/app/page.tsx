@@ -7,7 +7,6 @@ import Services from "../components/Services";
 import Portfolio from "../components/Portfolio";
 import Skills from "../components/Skills";
 import GitHubContributions from "../components/GitHubContributions";
-import Testimonials from "../components/Testimonials";
 import HireMe from "../components/HireMe";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
@@ -35,7 +34,6 @@ export default function Home() {
             <GitHubContributions username={data.personalInfo.githubUsername} />
           </div>
         </section>
-        <Testimonials testimonials={data.testimonials} />
         <HireMe hireMe={data.hireMe} />
       </main>
 

@@ -1,15 +1,15 @@
 {
   "personalInfo": {
     "name": "MUHAMMAD SAMI",
-    "title": "Senior Software Engineer",
-    "subtitle": "Full-Stack Developer & API Specialist",
-    "email": "muhammadsami501@gmail.com",
+    "title": "AI Software Engineer",
+    "subtitle": "AI Software Engineer",
+    "email": "mohammadsami501@gmail.com",
     "phone": "+92 313 2835015",
     "location": "Karachi, Pakistan",
     "profileName": "Muhammad Sami",
     "avatar": "/avatar-main.png",
     "whatsappNumber": "923132835015",
-    "resumePath": "/Muhammad Sami Resume.pdf",
+    "resumePath": "/Muhammad_Sami_AI_Software_Engineer_Resume.pdf",
     "github": "https://github.com/Sami-1999",
     "githubUsername": "Sami-1999",
     "linkedin": "https://www.linkedin.com/in/muhammad-sami-600700182",
@@ -22,28 +22,35 @@
     "text": "Software Engineer with 5 years of experience in Ecommerce, ERP, and CRM solutions. Expert in Laravel and RESTful APIs, and creator of a CRUD Generator that speeds development by 50%. Skilled at delivering scalable, high-performance applications that drive measurable business impact.",
     "stats": {
       "yearsExperience": "5",
-      "projectsCompleted": "50+",
+      "projectsCompleted": "25+",
       "apiIntegrations": "15+"
     }
   },
   "hero": {
     "headline": "Build. Integrate. Automate. Deliver.",
     "subheadingName": "Muhammad Sami",
-    "subheadingRole": "Full-Stack Developer & API Specialist",
-    "subheadingTagline": "Building scalable web solutions with 5+ years of expertise.",
-    "ctaLabel": "Let's Build",
+    "subheadingRole": "AI Software Engineer",
+    "subheadingTagline": "I build production systems with Laravel and Next.js, and wire AI into them: MCP servers, voice agents and LLM-powered automation.",
+    "ctaLabel": "Contact Me",
     "ctaTarget": "contact",
+    "resumeCtaLabel": "Download Resume",
     "availabilityBadge": "Available for new opportunities"
   },
   "about": {
     "heading": "Need a Scalable Web Solution? I Can Help You!",
     "paragraphs": [
-      "I'm Muhammad Sami, a Software Engineer with 5+ years of experience in Ecommerce, ERP, and CRM solutions. I specialize in Laravel and RESTful APIs, and I'm the creator of a CRUD Generator package that speeds up development by 50%.",
-      "I focus on delivering scalable, high-performance applications that drive measurable business impact. Every project gets clean architecture on the backend and smooth, responsive experiences on the frontend.",
-      "When I'm not coding, I'm exploring new tools, AI-powered automation, and better ways to build software."
+      "I'm Muhammad Sami, an AI Software Engineer based in Karachi with 5+ years of experience building production software. At Adalat Group, I work on Dentalzorg, an ERP platform used by dental clinics across the Netherlands and the UAE. I design and ship features end to end and review pull requests for the team.",
+      "My recent work brings AI into real products. I implemented the Model Context Protocol (MCP) across Dentalzorg's ERP modules so AI assistants can connect to them directly. I also built a production pipeline that connects Zoho, Retell AI, OpenAI and Cal.com.",
+      "My foundation is backend engineering: Laravel, PHP 8, REST APIs, MySQL, PostgreSQL and Redis, with Next.js, React and TypeScript on the frontend. I also maintain an open-source Laravel API CRUD Generator on Packagist."
     ]
   },
   "services": [
+    {
+      "icon": "robot",
+      "title": "AI Integration & Automation",
+      "description": "Bringing LLMs into existing products: MCP servers, AI voice agents, OpenAI integrations and workflow automation with n8n and Zapier.",
+      "popular": true
+    },
     {
       "icon": "code",
       "title": "Full-Stack Web Development",
@@ -69,12 +76,6 @@
       "popular": false
     },
     {
-      "icon": "robot",
-      "title": "Workflow Automation",
-      "description": "AI-powered automation and business process optimization (Zapier, n8n, Zoho Flow, Deluge).",
-      "popular": false
-    },
-    {
       "icon": "database",
       "title": "Database Design & Optimization",
       "description": "MySQL, PostgreSQL, Redis, MongoDB — performant queries and clean schemas.",
@@ -96,6 +97,32 @@
       "Git"
     ],
     "technical": {
+      "AI & LLM": [
+        {
+          "name": "MCP",
+          "logo": "https://cdn.simpleicons.org/modelcontextprotocol/ffffff"
+        },
+        {
+          "name": "OpenAI API",
+          "logo": "https://openai.com/favicon.ico"
+        },
+        {
+          "name": "Retell AI",
+          "logo": "https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/66d3843758a57dbf261e01bc_-logo-black.avif"
+        },
+        {
+          "name": "Python (uv)",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+        },
+        {
+          "name": "n8n",
+          "logo": "https://n8n.io/favicon.ico"
+        },
+        {
+          "name": "Zapier",
+          "logo": "https://cdn.simpleicons.org/zapier"
+        }
+      ],
       "Programming Languages": [
         {
           "name": "PHP",
@@ -134,6 +161,14 @@
         {
           "name": "Next.js",
           "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+        },
+        {
+          "name": "TanStack Query",
+          "logo": "https://cdn.simpleicons.org/reactquery"
+        },
+        {
+          "name": "Redux Toolkit",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg"
         },
         {
           "name": "Zoho Apps",
@@ -225,7 +260,7 @@
         },
         {
           "name": "Zapier",
-          "logo": "https://cdn.zapier.com/storage/photos/9bb9bd65601b96c3e7c937ef71ee5365.png"
+          "logo": "https://cdn.simpleicons.org/zapier"
         },
         {
           "name": "Jira",
@@ -376,6 +411,33 @@
   ],
   "projects": [
     {
+      "title": "Dentalzorg MCP Integration",
+      "description": "Implemented the Model Context Protocol across Dentalzorg ERP modules, so AI assistants can work with ERP data and features through a standard interface.",
+      "screenshot": "/projects/dentalzorg-mcp.svg",
+      "status": "Production",
+      "technologies": ["MCP", "Laravel", "AI Agents"],
+      "featured": true
+    },
+    {
+      "title": "AI Voice & Scheduling Pipeline",
+      "description": "Production pipeline connecting Zoho CRM, Retell AI voice agents, OpenAI and Cal.com to automate calls and appointment scheduling.",
+      "screenshot": "/projects/ai-voice-pipeline.svg",
+      "status": "Production",
+      "technologies": ["Retell AI", "OpenAI", "Zoho", "Cal.com"],
+      "featured": true
+    },
+    {
+      "title": "Laravel API CRUD Generator (Open Source)",
+      "description": "Laravel package that generates API CRUD scaffolding, published on Packagist.",
+      "screenshot": "/projects/laravel-crud-generator.svg",
+      "link": "https://packagist.org/packages/muhammadsami/laravel-crud-generator",
+      "linkText": "View on Packagist",
+      "githubLink": "https://github.com/sami-1999/laravel-crud-generator",
+      "status": "Published",
+      "technologies": ["Laravel", "PHP", "Open Source"],
+      "featured": true
+    },
+    {
       "title": "Dentalzorg ERP",
       "description": "Independently built key ERP modules for Dentalzorg, including a complete Dental CRM, a full Stock/Inventory Management system (lot-wise tracking, low-stock and expiry alerts, stock movement operations), an Asset Management module, and a Feedback Management system — plus select modules within the broader Order Management (OMS) and Project Management (PMS) systems, all integrated through clean, scalable APIs.",
       "screenshot": "/projects/dentalzorg.png",
@@ -404,15 +466,6 @@
       "status": "Live",
       "technologies": ["PHP", "Laravel", "MySQL", "Event Management"],
       "featured": true
-    },
-    {
-      "title": "Laravel API CRUD Generator",
-      "description": "Published a Composer package on Packagist to automate CRUD API generation using Artisan commands, streamlining route, controller, and model creation with validation. Reused across projects to reduce repetitive code and accelerate development.",
-      "screenshot": "/projects/placeholder.svg",
-      "link": "https://packagist.org/packages/muhammadsami/laravel-crud-generator",
-      "linkText": "View on Packagist",
-      "status": "Published",
-      "technologies": ["Laravel", "PHP", "Composer", "API Development"]
     },
     {
       "title": "Peoplefundme - Crowdfunding Platform",
@@ -479,50 +532,15 @@
       "technologies": ["PHP", "Laravel", "Payment Gateway", "MySQL"]
     }
   ],
-  "testimonials": [
-    {
-      "name": "James Whitfield",
-      "country": "United Kingdom",
-      "countryFlag": "🇬🇧",
-      "rating": 5,
-      "review": "Sami rebuilt our Laravel API layer and cut our average response time significantly. Clear communication and clean, well-documented code throughout.",
-      "verified": true
-    },
-    {
-      "name": "Lucas van der Berg",
-      "country": "Netherlands",
-      "countryFlag": "🇳🇱",
-      "rating": 5,
-      "review": "We hired Sami to build custom CRM modules for our dental ERP platform. He delivered exactly what we scoped, on time, with solid API integrations.",
-      "verified": true
-    },
-    {
-      "name": "Amara Okafor",
-      "country": "United States",
-      "countryFlag": "🇺🇸",
-      "rating": 5,
-      "review": "Great experience working with Sami on our e-commerce checkout flow. Reliable, responsive, and genuinely understands scalable backend architecture.",
-      "verified": true
-    }
-  ],
   "hireMe": {
-    "heading": "Ready to Start Your Project?",
-    "subheading": "All orders are placed securely through Fiverr or Upwork, with clear scope, revisions, and protected payments.",
-    "reasonsHeading": "Why order through these platforms?",
-    "reasons": [
-      "Secure Payments — payment protected until the order is delivered.",
-      "Clear Scope & Revisions — defined deliverables and revision rounds.",
-      "Verified Reviews — real client feedback from completed orders."
-    ],
-    "ctaHeading": "Let's Work Together",
-    "fiverr": {
-      "label": "Start Order on Fiverr",
-      "note": "You'll be redirected to place your order securely."
-    },
-    "upwork": {
-      "label": "Hire Me on Upwork",
-      "note": "You'll be redirected to place your order securely."
-    }
+    "label": "WORK WITH ME",
+    "heading": "Work With Me",
+    "subheading": "Open to full-time AI and software engineering roles: remote, on-site or relocation. For freelance projects, I'm also available on Upwork and Fiverr.",
+    "resumeLabel": "Download Resume",
+    "emailLabel": "Email Me",
+    "freelanceLabel": "Freelance:",
+    "fiverrLabel": "Fiverr",
+    "upworkLabel": "Upwork"
   },
   "contact": {
     "formTitle": "Have a Project in Mind? Tell Me Your Requirements",
@@ -544,7 +562,7 @@
     "Services",
     "Portfolio",
     "Skills",
-    "Hire Me",
+    "Work With Me",
     "Contact"
   ]
 }

@@ -6,6 +6,11 @@ import { PortfolioData } from "../types/portfolio";
 
 const data: PortfolioData = portfolioData as PortfolioData;
 
+const SITE_URL = "https://muhammadsamidev.vercel.app";
+const SITE_TITLE = `Muhammad Sami | ${data.personalInfo.title}`;
+const SITE_DESCRIPTION =
+  "AI Software Engineer building production systems with Laravel and Next.js, with MCP servers, voice agents and LLM automation built in.";
+
 const inter = Inter({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -17,16 +22,23 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://muhammadsamidev.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Muhammad Sami | Full-Stack Developer & API Specialist",
+    default: SITE_TITLE,
     template: "%s | Muhammad Sami"
   },
-  description: "Full-Stack Developer & API Specialist with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js. Expert in PHP, JavaScript, TypeScript, MySQL, and API integrations. Available for freelance projects on Fiverr and Upwork.",
+  description: SITE_DESCRIPTION,
   keywords: [
     "Muhammad Sami",
+    "AI Software Engineer",
+    "AI Engineer",
+    "Model Context Protocol",
+    "MCP",
+    "LLM Integration",
+    "AI Voice Agents",
+    "OpenAI",
+    "AI Automation",
     "Full-Stack Developer",
-    "API Specialist",
     "Laravel Developer",
     "PHP Developer",
     "React Developer",
@@ -65,23 +77,23 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://muhammadsamidev.vercel.app",
-    title: "Muhammad Sami | Full-Stack Developer & API Specialist",
-    description: "Full-Stack Developer & API Specialist with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js.",
+    url: SITE_URL,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     siteName: "Muhammad Sami Portfolio",
     images: [
       {
         url: "/avatar-main.png",
         width: 1200,
         height: 630,
-        alt: "Muhammad Sami - Full-Stack Developer & API Specialist",
+        alt: `Muhammad Sami - ${data.personalInfo.title}`,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muhammad Sami | Full-Stack Developer & API Specialist",
-    description: "Full-Stack Developer & API Specialist with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js.",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
     images: ["/avatar-main.png"],
     creator: "@muhammad_sami_dev",
   },
@@ -89,7 +101,7 @@ export const metadata: Metadata = {
     google: "google-site-verification-code",
   },
   alternates: {
-    canonical: "https://muhammadsamidev.vercel.app",
+    canonical: SITE_URL,
   },
   category: "Technology",
 };
@@ -116,9 +128,9 @@ export default function RootLayout({
               "@type": "Person",
               "name": data.personalInfo.profileName,
               "jobTitle": data.personalInfo.title,
-              "description": "Full-Stack Developer & API Specialist with 5+ years of experience building CRM, ERP, and RESTful APIs using Laravel, React.js, Next.js.",
-              "url": "https://muhammadsamidev.vercel.app",
-              "image": `https://muhammadsamidev.vercel.app${data.personalInfo.avatar}`,
+              "description": SITE_DESCRIPTION,
+              "url": SITE_URL,
+              "image": `${SITE_URL}${data.personalInfo.avatar}`,
               "email": data.personalInfo.email,
               "telephone": data.personalInfo.phone,
               "address": {
@@ -145,7 +157,12 @@ export default function RootLayout({
                 "CRM Development",
                 "ERP Development",
                 "Web Development",
-                "Full-Stack Development"
+                "Full-Stack Development",
+                "Model Context Protocol (MCP)",
+                "Large Language Models",
+                "AI Voice Agents",
+                "OpenAI API",
+                "Workflow Automation"
               ],
               "hasOccupation": {
                 "@type": "Occupation",

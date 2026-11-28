@@ -119,7 +119,7 @@ export async function POST(request: NextRequest) {
 
           <div style="margin-top: 30px; padding: 20px; background-color: #0A2540; border-radius: 8px; color: white;">
             <h3 style="margin-top: 0; color: #2563EB;">Muhammad Sami</h3>
-            <p style="margin: 5px 0;">Full-Stack Developer & API Specialist</p>
+            <p style="margin: 5px 0;">AI Software Engineer</p>
             <p style="margin: 5px 0;"> ${process.env.EMAIL_USER}</p>
             <p style="margin: 5px 0;"> Portfolio: https://muhammadsamidev.vercel.app</p>
           </div>

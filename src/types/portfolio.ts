@@ -34,6 +34,7 @@ export interface Hero {
   subheadingTagline: string;
   ctaLabel: string;
   ctaTarget: string;
+  resumeCtaLabel: string;
   availabilityBadge: string;
 }
 
@@ -85,33 +86,21 @@ export interface Project {
   screenshot?: string;
   link?: string;
   linkText?: string;
+  githubLink?: string;
   status: string;
   technologies?: string[];
   featured?: boolean;
 }
 
-export interface Testimonial {
-  name: string;
-  country: string;
-  countryFlag: string;
-  rating: number;
-  review: string;
-  verified: boolean;
-}
-
-export interface HireMePlatform {
-  label: string;
-  note: string;
-}
-
 export interface HireMe {
+  label: string;
   heading: string;
   subheading: string;
-  reasonsHeading: string;
-  reasons: string[];
-  ctaHeading: string;
-  fiverr: HireMePlatform;
-  upwork: HireMePlatform;
+  resumeLabel: string;
+  emailLabel: string;
+  freelanceLabel: string;
+  fiverrLabel: string;
+  upworkLabel: string;
 }
 
 export interface Contact {
@@ -135,7 +124,6 @@ export interface PortfolioData {
   skills: Skills;
   experience: Experience[];
   projects: Project[];
-  testimonials: Testimonial[];
   hireMe: HireMe;
   contact: Contact;
   footer: Footer;

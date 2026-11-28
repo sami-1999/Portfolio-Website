@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
+import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import Card from "./ui/Card";
 import { Project } from "../types/portfolio";
 
@@ -25,6 +26,7 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: index * 0.06 }}
       viewport={{ once: true }}
+      className="min-w-0"
     >
       <Card className="group p-0 overflow-hidden h-full flex flex-col">
         {project.screenshot && (
@@ -40,9 +42,9 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
           </div>
         )}
         <div className="p-8 flex flex-col flex-1">
-          <div className="flex items-center justify-between mb-3">
-            <h3 className="text-xl font-bold text-white">{project.title}</h3>
-            <span className={`px-3 py-1 rounded-full text-xs font-semibold ${statusStyles[project.status] ?? "bg-white/10 text-slate-300"}`}>
+          <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 mb-3">
+            <h3 className="text-xl font-bold text-white min-w-0">{project.title}</h3>
+            <span className={`shrink-0 px-3 py-1 rounded-full text-xs font-semibold ${statusStyles[project.status] ?? "bg-white/10 text-slate-300"}`}>
               {project.status}
             </span>
           </div>
@@ -56,16 +58,31 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
               ))}
             </div>
           )}
-          {project.link && (
-            <a
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-secondary px-5 py-2.5 text-sm self-start"
-            >
-              {project.linkText}
-              <FontAwesomeIcon icon={faArrowUpRightFromSquare} className="ml-2" />
-            </a>
+          {(project.link || project.githubLink) && (
+            <div className="flex flex-wrap gap-3">
+              {project.link && (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary px-5 py-2.5 text-sm self-start"
+                >
+                  {project.linkText}
+                  <FontAwesomeIcon icon={faArrowUpRightFromSquare} className="ml-2" />
+                </a>
+              )}
+              {project.githubLink && (
+                <a
+                  href={project.githubLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary px-5 py-2.5 text-sm self-start"
+                >
+                  <FontAwesomeIcon icon={faGithub} className="mr-2" />
+                  GitHub
+                </a>
+              )}
+            </div>
           )}
         </div>
       </Card>

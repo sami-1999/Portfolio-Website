@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: 'https://muhammadsamidev.vercel.app/#hire-me',
+      url: 'https://muhammadsamidev.vercel.app/#work-with-me',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.8,

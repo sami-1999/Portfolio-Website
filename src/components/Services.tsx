@@ -14,6 +14,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import SectionHeading from "./ui/SectionHeading";
 import Card from "./ui/Card";
+import { scrollToSection } from "../lib/scroll";
 import { Service } from "../types/portfolio";
 
 interface ServicesProps {
@@ -30,13 +31,6 @@ const iconMap: Record<string, IconDefinition> = {
 };
 
 export default function Services({ services }: ServicesProps) {
-  const scrollToContact = () => {
-    const element = document.getElementById("contact");
-    if (element) {
-      window.scrollTo({ top: element.offsetTop - 80, behavior: "smooth" });
-    }
-  };
-
   return (
     <section id="services" className="py-20 section-alt">
       <div className="max-w-6xl mx-auto px-6">
@@ -72,7 +66,7 @@ export default function Services({ services }: ServicesProps) {
         </div>
 
         <div className="flex justify-center">
-          <button onClick={scrollToContact} className="btn-primary px-8 py-4">
+          <button onClick={() => scrollToSection("contact")} className="btn-primary px-8 py-4">
             Discuss Your Project
             <FontAwesomeIcon icon={faArrowRight} className="ml-2" />
           </button>

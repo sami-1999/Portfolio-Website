@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8bc63f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8bc63f" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#8bc63f"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="600" fill="#1c1c1c"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <text x="400" y="72" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="4" fill="#8bc63f">ZERO-TOUCH AI SALES PIPELINE</text>
+
+  <!-- Voice waveform -->
+  <g stroke="#8bc63f" stroke-width="6" stroke-linecap="round" stroke-opacity="0.85">
+    <path d="M250 150v20"/><path d="M270 140v40"/><path d="M290 125v70"/><path d="M310 145v30"/>
+    <path d="M330 115v90"/><path d="M350 135v50"/><path d="M370 105v110"/><path d="M390 125v70"/>
+    <path d="M410 100v120"/><path d="M430 130v60"/><path d="M450 112v96"/><path d="M470 140v40"/>
+    <path d="M490 122v76"/><path d="M510 145v30"/><path d="M530 135v50"/><path d="M550 150v20"/>
+  </g>
+
+  <!-- Steps -->
+  <g>
+    <rect x="75" y="270" width="140" height="150" rx="16" fill="#141414" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="100" y="304" font-size="13" font-weight="700" fill="#8bc63f">01</text>
+    <text x="100" y="352" font-size="19" font-weight="700" fill="#ffffff">Zoho CRM</text>
+    <text x="100" y="378" font-size="13" fill="#94a3b8">New lead</text>
+    <text x="100" y="397" font-size="13" fill="#94a3b8">triggers flow</text>
+
+    <rect x="245" y="270" width="140" height="150" rx="16" fill="#8bc63f" fill-opacity="0.12" stroke="#8bc63f" stroke-width="2"/>
+    <text x="270" y="304" font-size="13" font-weight="700" fill="#8bc63f">02</text>
+    <text x="270" y="352" font-size="19" font-weight="700" fill="#ffffff">Retell AI</text>
+    <text x="270" y="378" font-size="13" fill="#cbd5e1">Voice agent</text>
+    <text x="270" y="397" font-size="13" fill="#cbd5e1">calls the lead</text>
+
+    <rect x="415" y="270" width="140" height="150" rx="16" fill="#141414" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="440" y="304" font-size="13" font-weight="700" fill="#8bc63f">03</text>
+    <text x="440" y="352" font-size="19" font-weight="700" fill="#ffffff">OpenAI</text>
+    <text x="440" y="378" font-size="13" fill="#94a3b8">Transcript</text>
+    <text x="440" y="397" font-size="13" fill="#94a3b8">intent analysis</text>
+
+    <rect x="585" y="270" width="140" height="150" rx="16" fill="#141414" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="610" y="304" font-size="13" font-weight="700" fill="#8bc63f">04</text>
+    <text x="610" y="352" font-size="19" font-weight="700" fill="#ffffff">Cal.com</text>
+    <text x="610" y="378" font-size="13" fill="#94a3b8">Meeting booked</text>
+    <text x="610" y="397" font-size="13" fill="#94a3b8">+ follow-up</text>
+  </g>
+
+  <g stroke="#8bc63f" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M217 345H239"/><path d="M387 345H409"/><path d="M557 345H579"/>
+  </g>
+
+  <text x="400" y="490" text-anchor="middle" font-size="14" fill="#64748b">Lead to booked meeting with zero manual steps</text>
+</svg>

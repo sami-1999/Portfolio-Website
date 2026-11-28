@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import VerticalLabel from "./ui/VerticalLabel";
 import { Skills as SkillsData } from "../types/portfolio";
@@ -9,15 +9,28 @@ interface SkillsProps {
   skills: SkillsData;
 }
 
-function handleLogoError(name: string) {
-  return (e: React.SyntheticEvent<HTMLImageElement>) => {
-    const target = e.target as HTMLImageElement;
-    target.style.display = "none";
-    const parent = target.parentElement;
-    if (parent) {
-      parent.innerHTML = `<span class="text-lg font-bold text-white">${name.charAt(0)}</span>`;
-    }
-  };
+/**
+ * Logo with a first-letter fallback kept in React state. Also catches images that
+ * failed before hydration (when React's onError never fires).
+ */
+function SkillLogo({ name, src, className }: { name: string; src: string; className: string }) {
+  const [failed, setFailed] = useState(false);
+  const imgRef = useRef<HTMLImageElement>(null);
+
+  useEffect(() => {
+    const img = imgRef.current;
+    if (img && img.complete && img.naturalWidth === 0) setFailed(true);
+  }, []);
+
+  if (failed) {
+    return <span className="text-lg font-bold text-white">{name.charAt(0)}</span>;
+  }
+
+  return (
+    // Plain <img>: logos come from many external CDNs that next/image would each need whitelisted.
+    // eslint-disable-next-line @next/next/no-img-element
+    <img ref={imgRef} src={src} alt={`${name} logo`} className={className} onError={() => setFailed(true)} />
+  );
 }
 
 const API_TAB = "API Integrations";
@@ -70,12 +83,7 @@ export default function Skills({ skills }: SkillsProps) {
                     <div key={api.name} className="bg-background rounded-xl border border-white/10 p-4">
                       <div className="flex flex-col items-center text-center">
                         <div className="w-10 h-10 mb-2 flex items-center justify-center bg-white/5 rounded-lg border border-white/10">
-                          <img
-                            src={api.logo}
-                            alt={`${api.name} logo`}
-                            className="w-6 h-6 object-contain"
-                            onError={handleLogoError(api.name)}
-                          />
+                          <SkillLogo name={api.name} src={api.logo} className="w-6 h-6 object-contain" />
                         </div>
                         <h4 className="text-xs font-semibold text-white mb-1">{api.name}</h4>
                         <p className="text-[11px] text-slate-500">{api.description}</p>
@@ -90,20 +98,18 @@ export default function Skills({ skills }: SkillsProps) {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
                   transition={{ duration: 0.3 }}
-                  className="grid grid-cols-4 sm:grid-cols-5 gap-4"
+                  className="grid grid-cols-3 sm:grid-cols-4 gap-4"
                 >
-                  {skills.technical[activeCategory].map((skill) => (
+                  {(skills.technical[activeCategory] ?? []).map((skill) => (
                     <div
                       key={skill.name}
                       title={skill.name}
-                      className="aspect-square rounded-xl bg-background border border-white/10 flex items-center justify-center hover:border-accent/40 transition-colors"
+                      className="rounded-xl bg-background border border-white/10 p-4 flex flex-col items-center justify-center text-center gap-2 hover:border-accent/40 transition-colors"
                     >
-                      <img
-                        src={skill.logo}
-                        alt={`${skill.name} logo`}
-                        className="w-8 h-8 object-contain"
-                        onError={handleLogoError(skill.name)}
-                      />
+                      <div className="w-10 h-10 flex items-center justify-center bg-white/5 rounded-lg border border-white/10">
+                        <SkillLogo name={skill.name} src={skill.logo} className="w-6 h-6 object-contain" />
+                      </div>
+                      <span className="text-xs font-semibold text-white leading-tight">{skill.name}</span>
                     </div>
                   ))}
                 </motion.div>
