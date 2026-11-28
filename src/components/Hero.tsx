@@ -2,10 +2,8 @@
 
 import { motion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faArrowRight, faCalendarCheck, faDownload, faLayerGroup, faPlug } from "@fortawesome/free-solid-svg-icons";
+import { faCalendarCheck, faLayerGroup, faPlug } from "@fortawesome/free-solid-svg-icons";
 import { Hero as HeroData, ProfessionalSummary } from "../types/portfolio";
-import { links } from "../lib/links";
-import { scrollToSection } from "../lib/scroll";
 
 interface HeroProps {
   hero: HeroData;
@@ -47,7 +45,7 @@ export default function Hero({ hero, stats }: HeroProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed"
+          className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-16 leading-relaxed"
         >
           <span className="font-semibold text-white">{hero.subheadingName}</span> — {hero.subheadingRole}. {hero.subheadingTagline}
         </motion.p>
@@ -56,22 +54,6 @@ export default function Hero({ hero, stats }: HeroProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="flex flex-col sm:flex-row justify-center gap-4 mb-16"
-        >
-          <a href={links.resume} download={links.resumeFileName} className="btn-primary px-8 py-4 text-base">
-            <FontAwesomeIcon icon={faDownload} className="mr-2" />
-            {hero.resumeCtaLabel}
-          </a>
-          <button onClick={() => scrollToSection(hero.ctaTarget)} className="btn-secondary px-8 py-4 text-base">
-            {hero.ctaLabel}
-            <FontAwesomeIcon icon={faArrowRight} className="ml-2" />
-          </button>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
           className="grid grid-cols-3 gap-4 md:gap-8 max-w-2xl mx-auto"
         >
           {statItems(stats).map((stat) => (

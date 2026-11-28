@@ -34,14 +34,10 @@ All external links (GitHub, LinkedIn, Fiverr, Upwork, resume, WhatsApp) live in 
   "headline": "Build. Integrate. Automate. Deliver.",
   "subheadingName": "Muhammad Sami",
   "subheadingRole": "AI Software Engineer",
-  "subheadingTagline": "I build production systems with Laravel and Next.js, ...",
-  "ctaLabel": "Contact Me",
-  "ctaTarget": "contact",
-  "resumeCtaLabel": "Download Resume",
-  "availabilityBadge": "Available for new opportunities"
+  "subheadingTagline": "I build production systems with Laravel and Next.js, ..."
 }
 ```
-Hero stats come from `professionalSummary.stats` (`yearsExperience` is shown with a `+` suffix; the other two are shown as written).
+The hero has no buttons on purpose: Resume and Contact are already in the navbar. Hero stats come from `professionalSummary.stats` (`yearsExperience` is shown with a `+` suffix; the other two are shown as written).
 The headline is plain text — `Hero.tsx` automatically colors the first letter of each word in accent blue.
 
 ### About

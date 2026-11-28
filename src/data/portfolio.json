@@ -30,11 +30,7 @@
     "headline": "Build. Integrate. Automate. Deliver.",
     "subheadingName": "Muhammad Sami",
     "subheadingRole": "AI Software Engineer",
-    "subheadingTagline": "I build production systems with Laravel and Next.js, and wire AI into them: MCP servers, voice agents and LLM-powered automation.",
-    "ctaLabel": "Contact Me",
-    "ctaTarget": "contact",
-    "resumeCtaLabel": "Download Resume",
-    "availabilityBadge": "Available for new opportunities"
+    "subheadingTagline": "I build production systems with Laravel and Next.js, and wire AI into them: MCP servers, voice agents and LLM-powered automation."
   },
   "about": {
     "heading": "Need a Scalable Web Solution? I Can Help You!",

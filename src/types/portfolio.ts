@@ -32,10 +32,6 @@ export interface Hero {
   subheadingName: string;
   subheadingRole: string;
   subheadingTagline: string;
-  ctaLabel: string;
-  ctaTarget: string;
-  resumeCtaLabel: string;
-  availabilityBadge: string;
 }
 
 export interface About {
