@@ -1,15 +1,12 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
 import portfolioData from "../data/portfolio.json";
 import { PortfolioData } from "../types/portfolio";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "../lib/site";
 
 const data: PortfolioData = portfolioData as PortfolioData;
-
-const SITE_URL = "https://muhammadsamidev.vercel.app";
-const SITE_TITLE = `Muhammad Sami | ${data.personalInfo.title}`;
-const SITE_DESCRIPTION =
-  "AI Software Engineer building production systems with Laravel and Next.js, with MCP servers, voice agents and LLM automation built in.";
+const { personalInfo } = data;
 
 const inter = Inter({
   variable: "--font-geist-sans",
@@ -21,89 +18,146 @@ const manrope = Manrope({
   subsets: ["latin"],
 });
 
+export const viewport: Viewport = {
+  themeColor: "#141414",
+  colorScheme: "dark",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: SITE_TITLE,
-    template: "%s | Muhammad Sami"
+    template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
+  applicationName: `${SITE_NAME} Portfolio`,
   keywords: [
     "Muhammad Sami",
     "AI Software Engineer",
     "AI Engineer",
     "Model Context Protocol",
-    "MCP",
+    "MCP Server Developer",
+    "RAG",
+    "Retrieval-Augmented Generation",
     "LLM Integration",
     "AI Voice Agents",
-    "OpenAI",
     "AI Automation",
-    "Full-Stack Developer",
+    "OpenAI API",
     "Laravel Developer",
-    "PHP Developer",
-    "React Developer",
     "Next.js Developer",
-    "API Developer",
-    "CRM Development",
+    "Full-Stack Developer",
     "ERP Development",
-    "RESTful APIs",
-    "JavaScript",
-    "TypeScript",
-    "MySQL",
+    "CRM Development",
+    "Supabase",
     "PostgreSQL",
-    "Docker",
-    "Git",
-    "Freelancer",
-    "Pakistan",
+    "Freelance Developer Pakistan",
     "Karachi",
-    "Web Development",
-    "Backend Development",
-    "Frontend Development"
   ],
-  authors: [{ name: "Muhammad Sami" }],
-  creator: "Muhammad Sami",
-  publisher: "Muhammad Sami",
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  formatDetection: { telephone: false },
   robots: {
     index: true,
     follow: true,
     googleBot: {
       index: true,
       follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
   },
+  // og:image / twitter:image come from app/opengraph-image.tsx (1200×630).
   openGraph: {
-    type: "website",
+    type: "profile",
     locale: "en_US",
-    url: SITE_URL,
+    url: "/",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    siteName: "Muhammad Sami Portfolio",
-    images: [
-      {
-        url: "/avatar-main.png",
-        width: 1200,
-        height: 630,
-        alt: `Muhammad Sami - ${data.personalInfo.title}`,
-      },
-    ],
+    siteName: `${SITE_NAME} Portfolio`,
+    firstName: "Muhammad",
+    lastName: "Sami",
   },
   twitter: {
     card: "summary_large_image",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: ["/avatar-main.png"],
-    creator: "@muhammad_sami_dev",
-  },
-  verification: {
-    google: "google-site-verification-code",
   },
   alternates: {
-    canonical: SITE_URL,
+    canonical: "/",
+  },
+  icons: {
+    apple: personalInfo.avatar,
   },
   category: "Technology",
+};
+
+const sameAs = [personalInfo.github, personalInfo.linkedin, personalInfo.fiverr, personalInfo.upwork].filter(Boolean);
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#person`,
+      name: SITE_NAME,
+      jobTitle: personalInfo.title,
+      description: SITE_DESCRIPTION,
+      url: SITE_URL,
+      image: `${SITE_URL}${personalInfo.avatar}`,
+      email: `mailto:${personalInfo.email}`,
+      telephone: personalInfo.phone,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Karachi",
+        addressCountry: "PK",
+      },
+      sameAs,
+      knowsAbout: [
+        "Model Context Protocol (MCP)",
+        "Retrieval-Augmented Generation (RAG)",
+        "Large Language Models",
+        "AI Voice Agents",
+        "OpenAI API",
+        "Workflow Automation",
+        "Laravel",
+        "PHP",
+        "Next.js",
+        "React",
+        "TypeScript",
+        "MySQL",
+        "PostgreSQL",
+        "Supabase",
+        "Redis",
+        "REST APIs",
+        "ERP Development",
+        "CRM Development",
+      ],
+      hasOccupation: {
+        "@type": "Occupation",
+        name: personalInfo.title,
+        occupationLocation: { "@type": "City", name: "Karachi, Pakistan" },
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: `${SITE_NAME} Portfolio`,
+      description: SITE_DESCRIPTION,
+      inLanguage: "en",
+      publisher: { "@id": `${SITE_URL}/#person` },
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${SITE_URL}/#profilepage`,
+      url: SITE_URL,
+      name: SITE_TITLE,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      mainEntity: { "@id": `${SITE_URL}/#person` },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -113,85 +167,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        <link rel="icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" href="/avatar-main.png" />
-        <meta name="theme-color" content="#141414" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-        {/* Structured Data */}
+      <body className={`${inter.variable} ${manrope.variable} antialiased`}>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Person",
-              "name": data.personalInfo.profileName,
-              "jobTitle": data.personalInfo.title,
-              "description": SITE_DESCRIPTION,
-              "url": SITE_URL,
-              "image": `${SITE_URL}${data.personalInfo.avatar}`,
-              "email": data.personalInfo.email,
-              "telephone": data.personalInfo.phone,
-              "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Karachi",
-                "addressCountry": "Pakistan"
-              },
-              "sameAs": [
-                data.personalInfo.github,
-                data.personalInfo.linkedin,
-                data.personalInfo.fiverr,
-                data.personalInfo.upwork
-              ],
-              "knowsAbout": [
-                "PHP",
-                "Laravel",
-                "JavaScript",
-                "TypeScript",
-                "React.js",
-                "Next.js",
-                "MySQL",
-                "PostgreSQL",
-                "RESTful APIs",
-                "CRM Development",
-                "ERP Development",
-                "Web Development",
-                "Full-Stack Development",
-                "Model Context Protocol (MCP)",
-                "Large Language Models",
-                "AI Voice Agents",
-                "OpenAI API",
-                "Workflow Automation"
-              ],
-              "hasOccupation": {
-                "@type": "Occupation",
-                "name": data.personalInfo.title,
-                "occupationLocation": {
-                  "@type": "City",
-                  "name": "Karachi, Pakistan"
-                }
-              }
-            })
-          }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
         />
-
-        {/* Additional SEO Tags */}
-        <meta property="og:site_name" content="Muhammad Sami Portfolio" />
-        <meta name="author" content="Muhammad Sami" />
-        <meta name="copyright" content="© 2026 Muhammad Sami. All rights reserved." />
-        <meta name="language" content="English" />
-        <meta name="revisit-after" content="7 days" />
-        <meta name="distribution" content="web" />
-        <meta name="rating" content="general" />
-
-        {/* Preconnect for performance */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      </head>
-      <body
-        className={`${inter.variable} ${manrope.variable} antialiased`}
-      >
         {children}
       </body>
     </html>

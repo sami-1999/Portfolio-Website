@@ -32,12 +32,30 @@ export default function Hero({ hero, stats }: HeroProps) {
       <div className="bg-orb w-[380px] h-[380px] bg-white/5 top-20 -right-24"></div>
 
       <div className="max-w-5xl mx-auto px-6 relative z-10 text-center">
+        {hero.availability && (
+          <motion.a
+            href="#work-with-me"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="inline-flex items-center gap-2 mb-8 px-4 py-1.5 rounded-full border border-accent/30 bg-accent/10 text-xs md:text-sm font-medium text-slate-200 hover:border-accent/60 transition-colors"
+          >
+            <span className="relative flex h-2 w-2" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full rounded-full bg-accent opacity-75 motion-safe:animate-ping"></span>
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent"></span>
+            </span>
+            {hero.availability}
+          </motion.a>
+        )}
+
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-[1.1]"
         >
+          {/* Name + role give crawlers and screen readers the page's real topic; visually the headline is unchanged. */}
+          <span className="sr-only">{hero.subheadingName}, {hero.subheadingRole}: </span>
           {splitHeadlineForAccent(hero.headline)}
         </motion.h1>
 

@@ -19,14 +19,15 @@
     "upwork": "https://www.upwork.com/freelancers/mohammadsami5"
   },
   "professionalSummary": {
-    "text": "Software Engineer with 5 years of experience in Ecommerce, ERP, and CRM solutions. Expert in Laravel and RESTful APIs, and creator of a CRUD Generator that speeds development by 50%. Skilled at delivering scalable, high-performance applications that drive measurable business impact.",
+    "text": "AI Software Engineer and senior full stack developer with 6 years of experience shipping production ERP, CRM, and e-commerce systems in Laravel, Next.js, and TypeScript. Built an MCP server that lets LLM agents securely query and act on a live dental ERP used by clinics in the Netherlands and UAE, and a voice-AI sales pipeline that books meetings with zero manual steps.",
     "stats": {
-      "yearsExperience": "5",
+      "yearsExperience": "6",
       "projectsCompleted": "25+",
       "apiIntegrations": "15+"
     }
   },
   "hero": {
+    "availability": "Open to AI roles & freelance work",
     "headline": "Build. Integrate. Automate. Deliver.",
     "subheadingName": "Muhammad Sami",
     "subheadingRole": "AI Software Engineer",
@@ -35,9 +36,9 @@
   "about": {
     "heading": "Need a Scalable Web Solution? I Can Help You!",
     "paragraphs": [
-      "I'm Muhammad Sami, an AI Software Engineer based in Karachi with 5+ years of experience building production software. At Adalat Group, I work on Dentalzorg, an ERP platform used by dental clinics across the Netherlands and the UAE. I design and ship features end to end and review pull requests for the team.",
+      "I'm Muhammad Sami, an AI Software Engineer based in Karachi with 6 years of experience building production software. At Adalat Group, I work on Dentalzorg, an ERP platform used by dental clinics across the Netherlands and the UAE. I design and ship features end to end and review pull requests for the team.",
       "My recent work brings AI into real products. I implemented the Model Context Protocol (MCP) across Dentalzorg's ERP modules so AI assistants can connect to them directly. I also built a production pipeline that connects Zoho, Retell AI, OpenAI and Cal.com.",
-      "My foundation is backend engineering: Laravel, PHP 8, REST APIs, MySQL, PostgreSQL and Redis, with Next.js, React and TypeScript on the frontend. I also maintain an open-source Laravel API CRUD Generator on Packagist."
+      "My foundation is backend engineering: Laravel, PHP 8, REST APIs, MySQL, PostgreSQL, Supabase and Redis, with Next.js, React and TypeScript on the frontend. I also maintain an open-source Laravel API CRUD Generator on Packagist."
     ]
   },
   "services": [
@@ -74,13 +75,13 @@
     {
       "icon": "database",
       "title": "Database Design & Optimization",
-      "description": "MySQL, PostgreSQL, Redis, MongoDB — performant queries and clean schemas.",
+      "description": "MySQL, PostgreSQL, Supabase, Redis, MongoDB —performant queries and clean schemas.",
       "popular": false
     }
   ],
   "skills": {
     "heading": "What My Programming Skill Set Includes",
-    "intro": "A well-rounded toolkit built over 5+ years of shipping production software — from backend APIs and databases to CRM automation and modern frontends.",
+    "intro": "A well-rounded toolkit built over 6 years of shipping production software — from backend APIs and databases to CRM automation and modern frontends.",
     "coreExpertise": [
       "PHP",
       "JavaScript (ES6)",
@@ -103,11 +104,15 @@
           "logo": "https://openai.com/favicon.ico"
         },
         {
-          "name": "Retell AI",
-          "logo": "https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/66d3843758a57dbf261e01bc_-logo-black.avif"
+          "name": "RAG (Retrieval-Augmented Generation)",
+          "logo": "/icons/rag.svg"
         },
         {
-          "name": "Python (uv)",
+          "name": "Retell AI",
+          "logo": "/icons/voice-agent.svg"
+        },
+        {
+          "name": "Python",
           "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
         },
         {
@@ -185,6 +190,10 @@
           "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
         },
         {
+          "name": "Supabase",
+          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg"
+        },
+        {
           "name": "MongoDB",
           "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
         },
@@ -197,10 +206,6 @@
         {
           "name": "Docker",
           "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
-        },
-        {
-          "name": "Supabase",
-          "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg"
         },
         {
           "name": "CI/CD Pipelines",
@@ -288,12 +293,12 @@
       {
         "name": "Retell AI",
         "description": "Voice Agent",
-        "logo": "https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/66d3843758a57dbf261e01bc_-logo-black.avif"
+        "logo": "/icons/voice-agent.svg"
       },
       {
         "name": "Cal.com",
         "description": "Scheduling Platform",
-        "logo": "https://cal.com/logo-white.svg"
+        "logo": "https://cdn.simpleicons.org/caldotcom/white"
       },
       {
         "name": "Stripe",
@@ -303,17 +308,17 @@
       {
         "name": "PayPal",
         "description": "Payment Gateway",
-        "logo": "https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-100px.png"
+        "logo": "https://cdn.simpleicons.org/paypal/009CDE"
       },
       {
         "name": "Twilio",
         "description": "Communication APIs",
-        "logo": "https://logo.svgcdn.com/l/twilio.png"
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twilio/twilio-original.svg"
       },
       {
         "name": "Google Maps",
         "description": "Maps & Location Services",
-        "logo": "https://developers.google.com/static/maps/images/maps-icon.svg"
+        "logo": "https://cdn.simpleicons.org/googlemaps"
       },
       {
         "name": "Umnico",
@@ -328,22 +333,22 @@
       {
         "name": "Square",
         "description": "Payment Processing",
-        "logo": "https://cdn.worldvectorlogo.com/logos/square-1.svg"
+        "logo": "https://cdn.simpleicons.org/square/white"
       },
       {
         "name": "Facebook Meta APIs",
         "description": "Social Media Integration",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Facebook_Logo_%282019%29.png/1024px-Facebook_Logo_%282019%29.png"
+        "logo": "https://cdn.simpleicons.org/facebook"
       },
       {
         "name": "WhatsApp Business API",
         "description": "Messaging Platform",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/512px-WhatsApp.svg.png"
+        "logo": "https://cdn.simpleicons.org/whatsapp"
       },
       {
         "name": "Pusher",
         "description": "Real-time Communication",
-        "logo": "https://pusher.com/static-logos/logo-mark/pusher-logo-mark-color.svg"
+        "logo": "https://cdn.simpleicons.org/pusher/white"
       },
       {
         "name": "OpenAI API",
@@ -360,52 +365,130 @@
   "experience": [
     {
       "title": "Senior Software Engineer",
-      "company": "Adalat Group (Dentalzorg)",
-      "period": "Dec 2024 - Present",
+      "company": "Adalat Group (Dentalzorg ERP)",
+      "period": "Dec 2024 – Present",
       "location": "Pakistan",
       "type": "Current",
       "achievements": [
-        "Developed a CRM module from scratch, including lead management, real-time client–agent communication, and integration with WhatsApp, Facebook (Meta) APIs, and Pusher for instant notifications.",
-        "Built a Stock Management System from scratch, covering Normal & Lot-wise inventory, low stock and expiry alerts, plus stock movement operations (In, Out, Transfer).",
-        "Collaborated in an Agile environment with Jira for sprint tracking and Git for version control, ensuring scalable and maintainable solutions."
+        "Designed and shipped a Model Context Protocol (MCP) server across the entire ERP, including the Inventory, Planning, HRMS, Appointments, and Patient (PMS) modules, with built-in access control, so LLM agents such as Claude can securely query and act on live, GDPR-regulated clinic data in the Netherlands and UAE.",
+        "Architected and shipped 4 ERP modules end-to-end (CRM, HRMS, Stock/Inventory, Asset Management), from technical design specs reviewed with the tech lead to production code across the Laravel API and Next.js/TypeScript frontends.",
+        "Delivered lot-wise inventory with low-stock and expiry alerts and cross-location transfers, eliminating manual stock reconciliation, then led its V1-to-V2 migration from React/Redux to Next.js, TanStack Query, and Zod.",
+        "Built real-time WhatsApp and Facebook messaging with Meta APIs and Pusher, centralizing all lead conversations in the CRM for 3 branches.",
+        "Designed a unified device-settings registry that replaced 5 hand-rolled storage mechanisms with one typed, SSR-safe API, taken through multiple design reviews to sign-off.",
+        "Review backend and frontend pull requests for logic bugs, security, and performance risks, catching defects before they reach production."
       ]
     },
     {
       "title": "Software Engineer",
       "company": "Quantum Computing Services",
-      "period": "Jan 2024 - Nov 2024",
+      "period": "Jan 2024 – Nov 2024",
       "location": "Pakistan",
       "type": "Full-time",
       "achievements": [
-        "Worked on an email marketing automation tool, contributing to both backend (Laravel) and frontend (Next.js) development in a collaborative team environment.",
-        "Engineered a custom SQL query builder to execute core database queries without Eloquent, significantly improving performance and response times.",
-        "Built and maintained RESTful APIs to ensure smooth data exchange between frontend and backend components.",
-        "Integrated APIs on the frontend and used Git for version control to manage and track development tasks effectively."
+        "Cut API response times by up to 40% on a high-volume email marketing platform by replacing Eloquent with a custom SQL query builder for heavy operations.",
+        "Designed and built the platform's core campaign engine in Laravel and Next.js."
       ]
     },
     {
-      "title": "Mid-Level Software Engineer",
+      "title": "Software Engineer",
       "company": "Salsoft Technologies",
-      "period": "Oct 2021 - Dec 2023",
+      "period": "Oct 2021 – Dec 2023",
       "location": "Pakistan",
       "type": "Full-time",
       "achievements": [
-        "Developed and maintained backend systems using PHP (Laravel), including custom CMS solutions, e-commerce platforms, and admin panels from backend to deployment.",
-        "Integrated third-party APIs and payment gateways, and used Blade templating to build responsive, dynamic interfaces with a focus on performance and usability."
+        "Delivered 10+ production Laravel applications (custom CMS, e-commerce platforms, admin panels) for clients in the UK, Canada, and Dubai, owning each from architecture to release.",
+        "Integrated Stripe and PayPal payment gateways and third-party APIs, and built responsive interfaces with Blade."
       ]
     },
     {
       "title": "PHP Developer",
       "company": "Mad Minds Creative",
-      "period": "Dec 2020 - Sep 2021",
+      "period": "Dec 2020 – Sep 2021",
       "location": "Pakistan",
       "type": "Full-time",
       "achievements": [
-        "Collaborated with team members to complete assigned tasks and converted static HTML templates into responsive, cross-browser-compatible WordPress themes with clean code structure."
+        "Converted 15+ static HTML templates into responsive, cross-browser WordPress themes with HTML5, CSS3, and PHP."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Software Engineering (BSSE)",
+      "institution": "Virtual University of Pakistan"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google AI Essentials",
+      "issuer": "Google (Coursera)",
+      "date": "Sep 2026",
+      "credentialId": "3U2Y4WNXN9NX",
+      "verifyUrl": "https://coursera.org/verify/specialization/3U2Y4WNXN9NX",
+      "badge": "/certifications/google-ai-essentials.png",
+      "courses": [
+        {
+          "name": "Introduction to AI",
+          "date": "Aug 2026",
+          "credentialId": "EUYCOKFKICWK",
+          "verifyUrl": "https://coursera.org/verify/EUYCOKFKICWK"
+        },
+        {
+          "name": "Maximize Productivity With AI Tools",
+          "date": "Aug 2026",
+          "credentialId": "3HKJFEA07V5W",
+          "verifyUrl": "https://coursera.org/verify/3HKJFEA07V5W"
+        },
+        {
+          "name": "Discover the Art of Prompting",
+          "date": "Sep 2026",
+          "credentialId": "WWRNLEDB1ECU",
+          "verifyUrl": "https://coursera.org/verify/WWRNLEDB1ECU"
+        },
+        {
+          "name": "Use AI Responsibly",
+          "date": "Sep 2026",
+          "credentialId": "SZS8L152I1UW",
+          "verifyUrl": "https://coursera.org/verify/SZS8L152I1UW"
+        },
+        {
+          "name": "Stay Ahead of the AI Curve",
+          "date": "Sep 2026",
+          "credentialId": "L5ASGV6TNJZT",
+          "verifyUrl": "https://coursera.org/verify/L5ASGV6TNJZT"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft DevOps Engineering Professional Certificate",
+      "issuer": "Microsoft (Coursera)",
+      "status": "In progress: 2 of 5 courses completed",
+      "courses": [
+        {
+          "name": "DevOps Platforms & Source Control",
+          "date": "Oct 2026",
+          "credentialId": "2FW1RTWBGVNY",
+          "verifyUrl": "https://coursera.org/verify/2FW1RTWBGVNY"
+        },
+        {
+          "name": "Pipeline Engineering & Automation",
+          "date": "Dec 2026",
+          "credentialId": "ZC4OGDA4THW1",
+          "verifyUrl": "https://coursera.org/verify/ZC4OGDA4THW1"
+        }
       ]
     }
   ],
   "projects": [
+    {
+      "title": "Dentalzorg ERP",
+      "description": "Production ERP for dental clinics in the Netherlands and UAE. Built key modules end to end: Dental CRM with real-time WhatsApp and Facebook messaging, Stock/Inventory Management (lot-wise tracking, low-stock and expiry alerts, cross-location transfers), Asset Management, HRMS and Feedback Management, plus features in the Order (OMS) and Patient (PMS) management modules.",
+      "screenshot": "/projects/dentalzorg.png",
+      "link": "https://www.dentalzorg.nl",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["Laravel", "PHP", "MySQL", "CRM", "ERP", "Next.js", "TypeScript"],
+      "featured": true
+    },
     {
       "title": "Dentalzorg MCP Integration",
       "description": "Implemented the Model Context Protocol across Dentalzorg ERP modules, so AI assistants can work with ERP data and features through a standard interface.",
@@ -415,11 +498,29 @@
       "featured": true
     },
     {
-      "title": "AI Voice & Scheduling Pipeline",
-      "description": "Production pipeline connecting Zoho CRM, Retell AI voice agents, OpenAI and Cal.com to automate calls and appointment scheduling.",
+      "title": "AI Sales Automation Pipeline",
+      "description": "Zero-touch sales pipeline: a new Zoho CRM lead triggers a Retell AI voice call, an OpenAI model reads the transcript for intent, and interested leads are booked in Cal.com with follow-up emails.",
       "screenshot": "/projects/ai-voice-pipeline.svg",
       "status": "Production",
-      "technologies": ["Retell AI", "OpenAI", "Zoho", "Cal.com"],
+      "technologies": ["Retell AI", "OpenAI", "Zoho", "Cal.com", "n8n", "Supabase"],
+      "featured": true
+    },
+    {
+      "title": "Email Marketing Platform",
+      "description": "High-volume email campaign platform with multi-server sending, smart scheduling, audience segmentation, bounce tracking and server monitoring. A custom SQL query builder for heavy operations cut API response times by up to 40%.",
+      "screenshot": "/projects/email-marketing.svg",
+      "status": "Production",
+      "technologies": ["Laravel", "Next.js", "MySQL", "Email APIs"],
+      "featured": true
+    },
+    {
+      "title": "PPrint - Custom Shirts E-commerce",
+      "description": "PPrint is a UK-based e-commerce platform for customizable shirts. Built a shirt customizer that lets shoppers pick styles and colors and add personalized text or graphics, with real-time previews, secure checkout, and account management — a responsive, CMS-integrated solution designed to enhance the shopping experience and drive sales.",
+      "screenshot": "/projects/pprint.png",
+      "link": "https://www.pprints.co.uk/",
+      "linkText": "Visit Website",
+      "status": "Live",
+      "technologies": ["PHP", "Laravel", "E-commerce", "CMS", "Payment Gateway"],
       "featured": true
     },
     {
@@ -434,26 +535,6 @@
       "featured": true
     },
     {
-      "title": "Dentalzorg ERP",
-      "description": "Independently built key ERP modules for Dentalzorg, including a complete Dental CRM, a full Stock/Inventory Management system (lot-wise tracking, low-stock and expiry alerts, stock movement operations), an Asset Management module, and a Feedback Management system — plus select modules within the broader Order Management (OMS) and Project Management (PMS) systems, all integrated through clean, scalable APIs.",
-      "screenshot": "/projects/dentalzorg.png",
-      "link": "https://www.dentalzorg.nl",
-      "linkText": "Visit Website",
-      "status": "Live",
-      "technologies": ["Laravel", "PHP", "MySQL", "CRM", "ERP"],
-      "featured": true
-    },
-    {
-      "title": "PPrint - Custom Shirts E-commerce",
-      "description": "PPrint is a UK-based e-commerce platform for customizable shirts. Built a shirt customizer that lets shoppers pick styles and colors and add personalized text or graphics, with real-time previews, secure checkout, and account management — a responsive, CMS-integrated solution designed to enhance the shopping experience and drive sales.",
-      "screenshot": "/projects/pprint.png",
-      "link": "https://www.pprints.co.uk/",
-      "linkText": "Visit Website",
-      "status": "Live",
-      "technologies": ["PHP", "Laravel", "E-commerce", "CMS", "Payment Gateway"],
-      "featured": true
-    },
-    {
       "title": "International Math Bee",
       "description": "Web application for International Math Bee, a competitive math event platform supporting student registrations, event/round management, and participant tracking for a global audience.",
       "screenshot": "/projects/international-math-bee.png",
@@ -461,7 +542,7 @@
       "linkText": "Visit Website",
       "status": "Live",
       "technologies": ["PHP", "Laravel", "MySQL", "Event Management"],
-      "featured": true
+      "featured": false
     },
     {
       "title": "Peoplefundme - Crowdfunding Platform",
@@ -470,7 +551,8 @@
       "link": "https://peoplefundme.com",
       "linkText": "Visit Website",
       "status": "Live",
-      "technologies": ["PHP", "Laravel", "Payment Gateway", "Crowdfunding"]
+      "technologies": ["PHP", "Laravel", "Payment Gateway", "Crowdfunding"],
+      "featured": false
     },
     {
       "title": "FireQuick",
@@ -479,7 +561,8 @@
       "link": "https://firequick.com/",
       "linkText": "Visit Website",
       "status": "Live",
-      "technologies": ["PHP", "Laravel", "Web Development"]
+      "technologies": ["PHP", "Laravel", "Web Development"],
+      "featured": false
     },
     {
       "title": "Dubai Desert Safari",
@@ -488,35 +571,32 @@
       "link": "https://www.dubaidesertsafari.ae/",
       "linkText": "Visit Website",
       "status": "Live",
-      "technologies": ["PHP", "Laravel", "Travel & Booking", "CMS"]
-    },
-    {
-      "title": "Email Marketing System",
-      "description": "Developed an email marketing platform with multi-server support for improved deliverability and load distribution. Implemented smart scheduling, audience segmentation, bounce tracking, and real-time server monitoring for high-volume, efficient email delivery.",
-      "screenshot": "/projects/placeholder.svg",
-      "status": "Production",
-      "technologies": ["Laravel", "Next.js", "MySQL", "Email APIs"]
+      "technologies": ["PHP", "Laravel", "Travel & Booking", "CMS"],
+      "featured": false
     },
     {
       "title": "Husmescobeats - Music Production Marketplace",
       "description": "A marketplace platform for producer Huseni Bembe, giving music producers and artists a shared space to license and sell beats. Built to provide affordable access to quality instrumentals while giving emerging producers a real platform to grow their careers.",
       "screenshot": "/projects/placeholder.svg",
-      "status": "Live",
-      "technologies": ["PHP", "Laravel", "E-commerce", "Payment Gateway"]
+      "status": "Delivered",
+      "technologies": ["PHP", "Laravel", "E-commerce", "Payment Gateway"],
+      "featured": false
     },
     {
       "title": "The Social Stash",
       "description": "A full-featured social networking platform with core social media functionality — profiles, posts, friend/follow connections, and real-time interactions — built with the same essential feature set users expect from mainstream platforms like Facebook.",
       "screenshot": "/projects/placeholder.svg",
-      "status": "Live",
-      "technologies": ["PHP", "Laravel", "Real-time", "Social Network"]
+      "status": "Delivered",
+      "technologies": ["PHP", "Laravel", "Real-time", "Social Network"],
+      "featured": false
     },
     {
       "title": "Website Design Engine",
       "description": "A responsive web design and development agency site built around a simple philosophy: don't just build websites, build brands. Showcases creative, brand-focused design services with a clean, conversion-oriented layout.",
       "screenshot": "/projects/placeholder.svg",
-      "status": "Live",
-      "technologies": ["PHP", "Laravel", "Web Design", "Responsive"]
+      "status": "Delivered",
+      "technologies": ["PHP", "Laravel", "Web Design", "Responsive"],
+      "featured": false
     },
     {
       "title": "Gotta Be In It To Win It - Lottery Platform",
@@ -525,7 +605,8 @@
       "link": "https://gottabeinittowinit.com/",
       "linkText": "Visit Website",
       "status": "Live",
-      "technologies": ["PHP", "Laravel", "Payment Gateway", "MySQL"]
+      "technologies": ["PHP", "Laravel", "Payment Gateway", "MySQL"],
+      "featured": false
     }
   ],
   "hireMe": {

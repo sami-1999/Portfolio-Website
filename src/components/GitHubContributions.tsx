@@ -93,43 +93,45 @@ export default function GitHubContributions({ username }: GitHubContributionsPro
 
   return (
     <div className="card p-8 overflow-x-auto">
-      <p className="text-sm text-slate-300 mb-6">
-        <span className="text-accent font-bold">{total}</span> contributions in {year} on{" "}
-        <a
-          href={`https://github.com/${username}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-accent hover:underline"
-        >
-          @{username}
-        </a>
-      </p>
+      <div className="mx-auto w-fit">
+        <p className="text-sm text-slate-300 mb-6">
+          <span className="text-accent font-bold">{total}</span> contributions in {year} on{" "}
+          <a
+            href={`https://github.com/${username}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent hover:underline"
+          >
+            @{username}
+          </a>
+        </p>
 
-      <div style={{ minWidth: weeks.length * COLUMN }}>
-        <div className="relative h-4 mb-1">
-          {monthLabels.map(({ weekIndex, label }) => (
-            <span
-              key={weekIndex}
-              className="absolute text-[10px] text-slate-500"
-              style={{ left: weekIndex * COLUMN }}
-            >
-              {label}
-            </span>
-          ))}
-        </div>
-        <div className="flex" style={{ gap: GAP }}>
-          {weeks.map((week, weekIndex) => (
-            <div key={weekIndex} className="flex flex-col" style={{ gap: GAP }}>
-              {week.map((day, dayIndex) => (
-                <div
-                  key={dayIndex}
-                  title={day ? `${day.count} contributions on ${day.date}` : undefined}
-                  className={`rounded-sm ${day ? levelColors[day.level] : "bg-transparent"}`}
-                  style={{ width: CELL, height: CELL }}
-                ></div>
-              ))}
-            </div>
-          ))}
+        <div style={{ minWidth: weeks.length * COLUMN }}>
+          <div className="relative h-4 mb-1">
+            {monthLabels.map(({ weekIndex, label }) => (
+              <span
+                key={weekIndex}
+                className="absolute text-[10px] text-slate-500"
+                style={{ left: weekIndex * COLUMN }}
+              >
+                {label}
+              </span>
+            ))}
+          </div>
+          <div className="flex" style={{ gap: GAP }}>
+            {weeks.map((week, weekIndex) => (
+              <div key={weekIndex} className="flex flex-col" style={{ gap: GAP }}>
+                {week.map((day, dayIndex) => (
+                  <div
+                    key={dayIndex}
+                    title={day ? `${day.count} contributions on ${day.date}` : undefined}
+                    className={`rounded-sm ${day ? levelColors[day.level] : "bg-transparent"}`}
+                    style={{ width: CELL, height: CELL }}
+                  ></div>
+                ))}
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>

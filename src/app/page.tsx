@@ -6,6 +6,7 @@ import About from "../components/About";
 import Services from "../components/Services";
 import Portfolio from "../components/Portfolio";
 import Skills from "../components/Skills";
+import Education from "../components/Education";
 import GitHubContributions from "../components/GitHubContributions";
 import HireMe from "../components/HireMe";
 import Contact from "../components/Contact";
@@ -29,6 +30,7 @@ export default function Home() {
         <Services services={data.services} />
         <Portfolio projects={data.projects} />
         <Skills skills={data.skills} />
+        <Education education={data.education} certifications={data.certifications} />
         <section className="py-12">
           <div className="max-w-6xl mx-auto px-6">
             <GitHubContributions username={data.personalInfo.githubUsername} />

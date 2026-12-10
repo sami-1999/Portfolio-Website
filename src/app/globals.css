@@ -44,6 +44,17 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Plain #hash links land below the fixed navbar (matches NAV_OFFSET in lib/scroll.ts). */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   background: var(--background);
   color: var(--foreground);

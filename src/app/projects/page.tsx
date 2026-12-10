@@ -4,15 +4,35 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowLeft } from "@fortawesome/free-solid-svg-icons";
 import portfolioData from "../../data/portfolio.json";
 import { PortfolioData } from "../../types/portfolio";
+import { SITE_NAME } from "../../lib/site";
 import ProjectCard from "../../components/ProjectCard";
 import Footer from "../../components/Footer";
 import WhatsAppButton from "../../components/WhatsAppButton";
 
 const data: PortfolioData = portfolioData as PortfolioData;
 
+const PAGE_TITLE = `All Projects | ${SITE_NAME}`;
+const PAGE_DESCRIPTION =
+  `Full list of projects built by ${SITE_NAME} — AI integrations (MCP, voice agents), Laravel APIs, CRM/ERP systems, e-commerce platforms, and more.`;
+
 export const metadata: Metadata = {
   title: "All Projects",
-  description: "Full list of projects built by Muhammad Sami — AI integrations (MCP, voice agents), Laravel APIs, CRM/ERP systems, e-commerce platforms, and more.",
+  description: PAGE_DESCRIPTION,
+  alternates: { canonical: "/projects" },
+  openGraph: {
+    type: "website",
+    url: "/projects",
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    // Overriding openGraph drops the inherited file-based image, so point at the shared one explicitly.
+    images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    images: ["/opengraph-image"],
+  },
 };
 
 export default function ProjectsPage() {

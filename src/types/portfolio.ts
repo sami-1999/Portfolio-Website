@@ -28,6 +28,8 @@ export interface ProfessionalSummary {
 }
 
 export interface Hero {
+  /** Optional status pill shown above the headline. */
+  availability?: string;
   headline: string;
   subheadingName: string;
   subheadingRole: string;
@@ -76,6 +78,43 @@ export interface Experience {
   achievements: string[];
 }
 
+export interface Education {
+  degree: string;
+  institution: string;
+}
+
+/** Every earned credential carries a public verify link. */
+export interface Credential {
+  credentialId: string;
+  verifyUrl: string;
+}
+
+export interface CertificationCourse extends Credential {
+  name: string;
+  date: string;
+}
+
+interface CertificationBase {
+  name: string;
+  issuer: string;
+  /** Optional badge image path, e.g. "/certifications/google-ai-essentials.png". */
+  badge?: string;
+}
+
+/** An earned certificate with its own credential; may also list its completed courses. */
+export interface CompletedCertification extends CertificationBase, Credential {
+  date: string;
+  courses?: CertificationCourse[];
+}
+
+/** A program still in progress: status plus one credential per completed course. */
+export interface InProgressCertification extends CertificationBase {
+  status: string;
+  courses: CertificationCourse[];
+}
+
+export type Certification = CompletedCertification | InProgressCertification;
+
 export interface Project {
   title: string;
   description: string;
@@ -119,6 +158,8 @@ export interface PortfolioData {
   services: Service[];
   skills: Skills;
   experience: Experience[];
+  education: Education[];
+  certifications: Certification[];
   projects: Project[];
   hireMe: HireMe;
   contact: Contact;

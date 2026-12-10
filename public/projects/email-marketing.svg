@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="45%" r="45%">
+      <stop offset="0" stop-color="#8bc63f" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8bc63f" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#8bc63f"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="600" fill="#1c1c1c"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <text x="400" y="72" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="4" fill="#8bc63f">HIGH-VOLUME EMAIL CAMPAIGNS</text>
+
+  <!-- Campaign -->
+  <rect x="75" y="190" width="160" height="150" rx="16" fill="#141414" stroke="#ffffff" stroke-opacity="0.15"/>
+  <rect x="131" y="214" width="48" height="34" rx="5" fill="none" stroke="#8bc63f" stroke-width="2.5"/>
+  <path d="M133 217l22 17 22-17" fill="none" stroke="#8bc63f" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="155" y="285" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">Campaign</text>
+  <text x="155" y="307" text-anchor="middle" font-size="13" fill="#94a3b8">audience segments</text>
+  <text x="155" y="325" text-anchor="middle" font-size="13" fill="#94a3b8">+ smart scheduling</text>
+
+  <path d="M239 265H285" stroke="#8bc63f" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Campaign engine -->
+  <rect x="292" y="180" width="180" height="170" rx="16" fill="#8bc63f" fill-opacity="0.12" stroke="#8bc63f" stroke-width="2"/>
+  <g fill="#8bc63f">
+    <rect x="356" y="208" width="52" height="9" rx="3"/>
+    <rect x="356" y="222" width="52" height="9" rx="3" fill-opacity="0.7"/>
+    <rect x="356" y="236" width="52" height="9" rx="3" fill-opacity="0.45"/>
+  </g>
+  <text x="382" y="285" text-anchor="middle" font-size="20" font-weight="800" fill="#ffffff">Campaign Engine</text>
+  <text x="382" y="307" text-anchor="middle" font-size="13" fill="#cbd5e1">custom SQL</text>
+  <text x="382" y="325" text-anchor="middle" font-size="13" fill="#cbd5e1">query builder</text>
+
+  <!-- fan-out to sending servers -->
+  <g stroke="#8bc63f" stroke-width="2" stroke-opacity="0.7" fill="none">
+    <path d="M472 265C515 265 515 185 552 185"/>
+    <path d="M472 265H552"/>
+    <path d="M472 265C515 265 515 345 552 345"/>
+  </g>
+
+  <!-- Sending servers -->
+  <g font-size="16" font-weight="600" fill="#ffffff">
+    <rect x="556" y="160" width="170" height="50" rx="12" fill="#141414" stroke="#ffffff" stroke-opacity="0.15"/>
+    <circle cx="580" cy="185" r="5" fill="#8bc63f"/><text x="596" y="191">Server 1</text>
+    <rect x="556" y="240" width="170" height="50" rx="12" fill="#141414" stroke="#ffffff" stroke-opacity="0.15"/>
+    <circle cx="580" cy="265" r="5" fill="#8bc63f"/><text x="596" y="271">Server 2</text>
+    <rect x="556" y="320" width="170" height="50" rx="12" fill="#141414" stroke="#ffffff" stroke-opacity="0.15"/>
+    <circle cx="580" cy="345" r="5" fill="#8bc63f"/><text x="596" y="351">Server 3</text>
+  </g>
+  <text x="641" y="398" text-anchor="middle" font-size="14" font-weight="700" fill="#94a3b8">Multi-server sending</text>
+
+  <!-- Result -->
+  <rect x="270" y="418" width="260" height="52" rx="26" fill="#8bc63f" fill-opacity="0.12" stroke="#8bc63f" stroke-opacity="0.6"/>
+  <text x="400" y="451" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff"><tspan fill="#8bc63f">−40%</tspan> API response time</text>
+
+  <text x="400" y="510" text-anchor="middle" font-size="14" fill="#64748b">Bounce tracking · server monitoring</text>
+</svg>

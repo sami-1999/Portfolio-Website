@@ -17,6 +17,7 @@ const statusStyles: Record<string, string> = {
   Live: "bg-accent/15 text-accent border border-accent/30",
   Published: "bg-sky-500/15 text-sky-400 border border-sky-500/30",
   Production: "bg-amber-500/15 text-amber-400 border border-amber-500/30",
+  Delivered: "bg-violet-500/15 text-violet-400 border border-violet-500/30",
 };
 
 export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
