@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowUp } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
@@ -17,7 +18,13 @@ export default function Footer({ copyright }: FooterProps) {
           <span className="text-accent">.</span>
         </div>
 
-        <p className="text-white/70 text-sm order-3 md:order-none">{copyright}</p>
+        <p className="text-white/70 text-sm order-3 md:order-none">
+          {copyright}
+          {" · "}
+          <Link href="/privacy" className="hover:text-white underline underline-offset-2">
+            Privacy
+          </Link>
+        </p>
 
         <div className="flex items-center gap-4">
           <a href={links.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-colors">
